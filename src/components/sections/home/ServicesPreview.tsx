@@ -1,4 +1,4 @@
-import Image from "next/image";
+
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import Container from "@/components/layout/Container";
@@ -7,66 +7,73 @@ import { services } from "@/data/services";
 
 export default function ServicesPreview() {
   return (
-    <section className="relative border-y border-white/[0.08] py-24 sm:py-32" aria-labelledby="services-heading">
-      <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_20%_50%,rgba(255,255,255,0.04),transparent_45%)]" />
+    <section
+      className="border-y border-white/10 bg-[#0d0d0d] py-20 sm:py-28"
+      aria-labelledby="services-heading"
+    >
       <Container>
         <FadeIn>
-          <div className="relative mb-10 grid items-center gap-2 sm:mb-14 lg:grid-cols-[1fr_0.72fr] lg:gap-8">
-            <div className="relative z-10 max-w-3xl">
-              <p className="text-[11px] font-medium uppercase tracking-[0.28em] text-white/80">
-                What we do
+          <div className="mb-10 flex flex-col justify-between gap-6 sm:mb-14 md:flex-row md:items-end">
+            <div className="max-w-2xl">
+              <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#f40009]">
+                Our Services
               </p>
+
               <h2
                 id="services-heading"
-                className="mt-4 text-4xl font-semibold leading-tight tracking-[-0.05em] text-white sm:text-5xl md:text-6xl"
+                className="mt-4 text-3xl font-bold leading-tight tracking-tight text-white sm:text-5xl"
               >
-                Technology with a purpose.
+                Everything your business needs to grow digitally.
               </h2>
-              <p className="mt-5 max-w-2xl text-base leading-7 text-zinc-400">
-                From a first experiment to a production-ready product, VSW helps
-                ideas move forward with clear thinking and careful engineering.
+
+              <p className="mt-5 max-w-xl text-sm leading-7 text-zinc-400 sm:text-base">
+                Whether you&apos;re starting a business or improving an existing
+                one, we provide the technology and support to move you forward.
               </p>
-              <Link
-                href="/services"
-                className="group mt-6 inline-flex items-center gap-2 text-sm text-zinc-300 transition hover:text-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
-              >
-                Explore all capabilities
-                <ArrowUpRight className="size-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-              </Link>
             </div>
 
-            <div className="relative mx-auto aspect-[1.42/1] w-full max-w-[430px] lg:justify-self-end">
-              <Image
-                src="/visuals/home-prism.svg"
-                alt=""
-                fill
-                sizes="(max-width: 1024px) 100vw, 430px"
-                className="object-contain"
-              />
-            </div>
+            <Link
+              href="/services"
+              className="group inline-flex w-fit shrink-0 items-center gap-2 text-sm font-semibold text-white transition hover:text-[#f40009]"
+            >
+              Explore all services
+              <ArrowUpRight className="size-4 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
+            </Link>
           </div>
         </FadeIn>
 
-        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-          {services.slice(0, 4).map((service, index) => (
-            <Link
-              key={service.title}
-              href="/services#offerings"
-              className="group rounded-2xl border border-white/[0.08] bg-white/[0.02] p-5 transition duration-300 hover:border-white/20 hover:bg-white/[0.04] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white sm:p-6"
-            >
-              <div className="flex items-center justify-between">
-                <span className="text-[10px] tracking-[0.16em] text-zinc-600">
-                  0{index + 1}
-                </span>
-                <ArrowUpRight className="size-4 text-zinc-600 transition group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-white" />
-              </div>
-              <h3 className="mt-9 text-lg font-medium leading-snug text-zinc-100">
-                {service.title}
-              </h3>
-              <p className="mt-3 text-sm leading-6 text-zinc-500">
-                {service.description}
-              </p>
-            </Link>
+        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          {services.map(({ title, description, icon: Icon }, index) => (
+            <FadeIn key={title} delay={index * 0.07}>
+              <Link
+                href="/services#offerings"
+                className="group flex h-full min-h-[245px] flex-col rounded-xl border border-white/10 bg-[#141414] p-6 transition duration-300 hover:-translate-y-1 hover:border-[#f40009]/50 hover:bg-[#191919] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#f40009]"
+              >
+                <div className="flex items-center justify-between">
+                  <div className="flex size-11 items-center justify-center rounded-lg bg-[#f40009]/10 text-[#f40009] transition group-hover:bg-[#f40009] group-hover:text-white">
+                    <Icon size={21} strokeWidth={1.8} />
+                  </div>
+
+                  <span className="text-xs font-medium tracking-widest text-zinc-600">
+                    {String(index + 1).padStart(2, "0")}
+                  </span>
+                </div>
+
+                <div className="mt-auto pt-10">
+                  <h3 className="text-lg font-semibold text-white">
+                    {title}
+                  </h3>
+
+                  <p className="mt-3 text-sm leading-6 text-zinc-400">
+                    {description}
+                  </p>
+                </div>
+
+                <div className="mt-5 flex justify-end">
+                  <ArrowUpRight className="size-4 text-zinc-600 transition group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-[#f40009]" />
+                </div>
+              </Link>
+            </FadeIn>
           ))}
         </div>
       </Container>

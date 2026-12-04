@@ -1,32 +1,35 @@
-export const services = [
+
+import { Globe2, Lightbulb, Smartphone, type LucideIcon } from "lucide-react";
+
+export const services: {
+  title: string;
+  description: string;
+  icon: LucideIcon;
+  image: string;
+  imageAlt: string;
+}[] = [
   {
-    title: "Websites & Digital Platforms",
+    title: "Web Development",
     description:
-      "Fast, responsive websites that give your business a clear story, a confident first impression, and room to grow.",
+      "Fast, polished websites and online stores that tell your story, earn trust, and turn visitors into customers.",
+    icon: Globe2,
+    image: "https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1000&q=85",
+    imageAlt: "Developer working on a website at a desktop workstation",
   },
   {
-    title: "Web Applications & SaaS",
+    title: "App Development",
     description:
-      "Custom dashboards, portals, and product experiences that turn complex workflows into simple, useful software.",
+      "Custom web and mobile applications that simplify workflows and help your business serve customers better.",
+    icon: Smartphone,
+    image: "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=1000&q=85",
+    imageAlt: "Modern smartphone representing mobile application development",
   },
   {
-    title: "Mobile Applications",
+    title: "Technical Consultancy",
     description:
-      "Thoughtful mobile product experiences for iOS and Android, planned around real user needs and practical delivery.",
-  },
-  {
-    title: "E-commerce",
-    description:
-      "Storefronts and commerce flows designed to make product discovery, checkout, and day-to-day management easier.",
-  },
-  {
-    title: "WordPress & CMS",
-    description:
-      "Flexible content-managed websites with a tailored visual system and the tools your team needs to keep them current.",
-  },
-  {
-    title: "Product Research & Prototyping",
-    description:
-      "Technical discovery, interface experiments, and working prototypes that help validate an idea before a full build.",
+      "Straightforward advice on technology, architecture, and digital priorities—so you can make confident decisions.",
+    icon: Lightbulb,
+    image: "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1000&q=85",
+    imageAlt: "Technology planning and professional business consultation",
   },
 ];

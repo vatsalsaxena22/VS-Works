@@ -6,7 +6,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Services",
   description:
-    "Websites, web applications, mobile products, e-commerce, and product research from VSW Research & Development.",
+    "Explore web development, app development, technical support, and technical consultancy for your business.",
 };
 
 export default function ServicesPage() {

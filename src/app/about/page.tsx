@@ -1,13 +1,13 @@
 import AboutHero from "@/components/sections/about/AboutHero";
 import AboutIntro from "@/components/sections/about/AboutIntro";
-import Skills from "@/components/sections/about/Skills";
 import Ecosystem from "@/components/sections/about/Ecosystem";
+import TechStack from "@/components/sections/home/TechStack";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "About the studio",
+  title: "About VS Works",
   description:
-    "Meet VSW Research & Development: an independent digital studio exploring technology and building useful software products.",
+    "Meet VS Works, a digital partner helping businesses with web development, apps, technical support, and consultancy.",
 };
 
 export default function AboutPage() {
@@ -15,7 +15,7 @@ export default function AboutPage() {
     <main id="main" className="bg-transparent text-foreground">
       <AboutHero />
       <AboutIntro />
-      <Skills />
+      <TechStack />
       <Ecosystem />
     </main>
   );

@@ -6,7 +6,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Start a project",
   description:
-    "Tell VSW Research & Development about your website, app, or digital product idea.",
+    "Tell VS Works about your website, app, or technical support needs.",
 };
 
 export default function HirePage() {

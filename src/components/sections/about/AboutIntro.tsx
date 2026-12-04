@@ -20,11 +20,11 @@ const principles = [
 
 export default function AboutIntro() {
   return (
-    <section className="pb-24 sm:pb-32">
+    <section className="border-y border-white/10 bg-[#0d0d0d] py-20 sm:py-28">
       <Container>
         <div className="grid gap-12 lg:grid-cols-[1fr_0.9fr] lg:gap-20">
           <div>
-            <p className="text-[11px] font-medium uppercase tracking-[0.28em] text-white/80">
+            <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[#f40009]">
               The studio
             </p>
             <h2 className="mt-5 text-3xl font-semibold leading-tight tracking-[-0.05em] text-white sm:text-4xl md:text-5xl">
@@ -32,20 +32,18 @@ export default function AboutIntro() {
             </h2>
             <div className="mt-7 space-y-5 text-base leading-7 text-zinc-400">
               <p>
-                VSW is led by developer Vatsal Saxena and brings product
-                thinking together with hands-on full-stack development. The
-                studio works across websites, web applications, and mobile
-                product experiences.
+                VS Works is led by developer Vatsal Saxena and pairs practical
+                business thinking with hands-on web and app development.
               </p>
               <p>
-                Every project starts with the question behind the brief. From
-                there, research, design, and engineering work together to make
-                a clear idea useful in the real world.
+                Every project starts by understanding what your business
+                needs. We recommend the right approach, build with care, and
+                stay available when you need technical support.
               </p>
             </div>
           </div>
 
-          <div className="rounded-[1.75rem] border border-white/[0.09] bg-[#0c121a] p-6 sm:p-8">
+          <div className="rounded-2xl border border-white/10 bg-[#141414] p-6 sm:p-8">
             <p className="text-[11px] font-medium uppercase tracking-[0.25em] text-zinc-500">
               Working principles
             </p>
@@ -53,7 +51,7 @@ export default function AboutIntro() {
               {principles.map((principle, index) => (
                 <div key={principle.title} className="py-5 first:pt-0 last:pb-0">
                   <div className="flex items-baseline gap-3">
-                    <span className="text-[10px] tracking-[0.14em] text-white/70">
+                    <span className="text-[10px] tracking-[0.14em] text-[#f40009]">
                       0{index + 1}
                     </span>
                     <h3 className="text-lg font-medium text-white">

@@ -29,10 +29,10 @@ export default function WorksGrid() {
                   type="button"
                   aria-pressed={active}
                   onClick={() => setActiveCategory(category)}
-                  className={`rounded-full border px-4 py-2 text-xs transition duration-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white ${
+                  className={`rounded-full border px-4 py-2 text-xs transition duration-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#f40009] ${
                     active
-                      ? "border-white/50 bg-white text-[#070707]"
-                      : "border-white/[0.1] bg-white/[0.02] text-zinc-400 hover:border-white/25 hover:text-white"
+                      ? "border-[#f40009] bg-[#f40009] text-white"
+                      : "border-white/[0.1] bg-white/[0.02] text-zinc-400 hover:border-[#f40009]/50 hover:text-white"
                   }`}
                 >
                   {category}

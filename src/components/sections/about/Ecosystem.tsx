@@ -30,22 +30,22 @@ const pillars = [
 
 export default function Ecosystem() {
   return (
-    <section className="py-24 sm:py-32" aria-labelledby="pillars-heading">
+    <section className="py-20 sm:py-28" aria-labelledby="pillars-heading">
       <Container>
         <div className="mb-12 grid gap-8 sm:mb-14 md:grid-cols-[1fr_0.7fr] md:items-end">
           <div className="max-w-3xl">
-            <p className="text-[11px] font-medium uppercase tracking-[0.28em] text-white/80">
-              Research &amp; development
+            <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[#f40009]">
+              A straightforward approach
             </p>
             <h2
               id="pillars-heading"
               className="mt-4 text-4xl font-semibold leading-tight tracking-[-0.05em] text-white sm:text-5xl md:text-6xl"
             >
-              Explore. Test. Build.
+              Understand. Build. Support.
             </h2>
             <p className="mt-5 max-w-2xl text-base leading-7 text-zinc-400">
-              Curiosity gives us room to explore. A clear process helps us turn
-              what we learn into useful digital products.
+              We get to know your goals, build a solution that fits, and help
+              keep it working as your business grows.
             </p>
           </div>
           <div className="relative mx-auto aspect-[2.7/1] w-full max-w-[480px] md:justify-self-end">
@@ -63,10 +63,10 @@ export default function Ecosystem() {
           {pillars.map((pillar) => (
             <article
               key={pillar.number}
-              className="rounded-[1.5rem] border border-white/[0.08] bg-[#0a0f15] p-6 sm:p-8"
+              className="rounded-2xl border border-white/10 bg-[#141414] p-6 sm:p-8"
             >
               <div className="flex items-center justify-between">
-                <span className="text-xs tracking-[0.16em] text-white/70">
+                <span className="text-xs tracking-[0.16em] text-[#f40009]">
                   {pillar.number}
                 </span>
                 <span className="rounded-full border border-white/[0.08] px-3 py-1.5 text-[10px] uppercase tracking-[0.16em] text-zinc-500">

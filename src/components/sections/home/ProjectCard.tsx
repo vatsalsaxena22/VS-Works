@@ -25,9 +25,9 @@ export default function ProjectCard({
     <Link
       href={`/works/${slug}`}
       aria-label={`View the ${title} case study`}
-      className="group block h-full overflow-hidden rounded-[1.75rem] border border-white/[0.09] bg-[#0a0f15] transition duration-500 hover:-translate-y-1 hover:border-white/25 hover:bg-[#101820] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
+      className="group block h-full overflow-hidden rounded-2xl border border-white/10 bg-[#141414] transition duration-300 hover:-translate-y-1 hover:border-[#f40009]/40 hover:bg-[#191919] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#f40009]"
     >
-      <div className="relative aspect-16/8 overflow-hidden bg-[#101820]">
+      <div className="relative aspect-16/8 overflow-hidden bg-[#111111]">
         <Image
           src={image}
           alt={imageAlt}
@@ -38,7 +38,7 @@ export default function ProjectCard({
         />
         <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent" />
         <div className="absolute left-5 top-5">
-          <span className="rounded-full border border-white/15 bg-black/40 px-3.5 py-1.5 text-[10px] font-medium uppercase tracking-[0.2em] text-zinc-200 backdrop-blur-md">
+          <span className="rounded-full border border-white/15 bg-black/50 px-3.5 py-1.5 text-[10px] font-medium uppercase tracking-[0.2em] text-zinc-200 backdrop-blur-md">
             {category}
           </span>
         </div>
@@ -47,7 +47,7 @@ export default function ProjectCard({
       <div className="p-6 sm:p-8">
         <div className="flex items-center justify-between gap-4 text-xs text-zinc-500">
           <span>{year}</span>
-          <span className="inline-flex items-center gap-2 transition-colors group-hover:text-white">
+          <span className="inline-flex items-center gap-2 transition-colors group-hover:text-[#f40009]">
             View case study
             <ArrowUpRight className="size-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
           </span>

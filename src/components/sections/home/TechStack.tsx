@@ -1,56 +1,76 @@
+
+import Image from "next/image";
 import Container from "@/components/layout/Container";
+import FadeIn from "@/components/animations/FadeIn";
 
 const stack = [
-  "Next.js",
-  "TypeScript",
-  "React",
-  "Tailwind CSS",
-  "Node.js",
-  "Express",
-  "MongoDB",
-  "PHP",
-  "WordPress",
-  "WooCommerce",
-  "JavaScript",
-  "Git",
+  { name: "HTML", icon: "html5-original" },
+  { name: "CSS", icon: "css-original" },
+  { name: "Tailwind CSS", icon: "tailwindcss-original" },
+  { name: "JavaScript", icon: "javascript-original" },
+  { name: "TypeScript", icon: "typescript-original" },
+  { name: "Node.js", icon: "nodejs-original" },
+  { name: "React", icon: "react-original" },
+  { name: "Express", icon: "express-original" },
+  { name: "MongoDB", icon: "mongodb-original" },
+  { name: "Next.js", icon: "nextjs-original" },
+  { name: "PostgreSQL", icon: "postgresql-plain" },
+  { name: "Git", icon: "git-original" },
+  { name: "Docker", icon: "docker-plain" },
+  { name: "Vercel", icon: "vercel-original" },
+  { name: "WordPress", icon: "wordpress-plain" },
+  { name: "WooCommerce", icon: "woocommerce-plain" },
+  { name: "PHP", icon: "php-original" },
+  { name: "MySQL", icon: "mysql-original" },
 ];
 
 export default function TechStack() {
   return (
-    <section className="relative overflow-hidden border-y border-white/[0.08] py-24 sm:py-32" aria-labelledby="technology-heading">
-      <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_85%_50%,rgba(255,255,255,0.04),transparent_45%)]" />
+    <section
+      className="border-y border-white/10 bg-[#0d0d0d] py-20 sm:py-28"
+      aria-labelledby="technology-heading"
+    >
       <Container>
-        <div className="relative grid gap-10 lg:grid-cols-[0.9fr_1.1fr] lg:items-end">
-          <div className="max-w-xl">
-            <p className="text-[11px] font-medium uppercase tracking-[0.28em] text-white/80">
-              Tools for the work
+        <FadeIn>
+          <div className="mb-10 max-w-2xl sm:mb-14">
+            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#f40009]">
+              Technologies We Use
             </p>
+
             <h2
               id="technology-heading"
-              className="mt-4 text-4xl font-semibold leading-tight tracking-[-0.05em] text-white sm:text-5xl md:text-6xl"
+              className="mt-4 text-3xl font-bold leading-tight tracking-tight text-white sm:text-5xl"
             >
-              A flexible technology stack.
+              The right tools to build better solutions.
             </h2>
-            <p className="mt-5 text-base leading-7 text-zinc-400">
-              The right tools depend on the problem. We choose technologies to
-              fit the product, the team, and the next stage of growth.
+
+            <p className="mt-5 max-w-xl text-sm leading-7 text-zinc-400 sm:text-base">
+              We work with trusted technologies to create websites,
+              applications and digital solutions tailored to your business.
             </p>
           </div>
+        </FadeIn>
 
-          <div className="flex flex-wrap gap-2.5">
-            {stack.map((item, index) => (
-              <span
-                key={item}
-                className={`rounded-full border px-4 py-2.5 text-sm transition hover:border-white/30 hover:text-white ${
-                  index < 4
-                    ? "border-white/15 bg-white/[0.06] text-zinc-200"
-                    : "border-white/[0.09] bg-white/[0.025] text-zinc-400"
-                }`}
-              >
-                {item}
-              </span>
-            ))}
-          </div>
+        <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
+          {stack.map((item, index) => (
+            <FadeIn key={item.name} delay={index * 0.035}>
+              <div className="group flex min-h-[105px] items-center gap-3 rounded-xl border border-white/10 bg-[#141414] px-4 py-5 transition duration-300 hover:border-[#f40009]/40 hover:bg-[#191919] sm:flex-col sm:justify-center sm:gap-3 sm:px-3">
+                <Image
+                  src={`https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/${item.icon.split("-")[0]}/${item.icon}.svg`}
+                  alt=""
+                  width={32}
+                  height={32}
+                  loading="lazy"
+                  unoptimized
+                  className="size-8 shrink-0 object-contain transition duration-300 group-hover:scale-110"
+                />
+
+                <span className="text-sm font-medium text-zinc-300 transition group-hover:text-white">
+                  {item.name}
+                </span>
+              </div>
+            </FadeIn>
+          ))}
         </div>
       </Container>
     </section>

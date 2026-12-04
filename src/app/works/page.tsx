@@ -5,7 +5,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Selected work",
   description:
-    "Explore selected websites, web products, and interface work from VSW Research & Development.",
+    "Explore websites, apps, and digital products built by VS Works.",
 };
 
 export default function WorksPage() {

@@ -1,6 +1,6 @@
-# VSW Research & Development
+# VS Works
 
-VSW Research & Development is an independent digital studio exploring web technology and building useful websites, web applications, and mobile products. This site presents the studio’s capabilities, selected work, approach, and project inquiry form.
+VS Works helps businesses with web development, app development, technical support, and technical consultancy. This site presents the studio’s services, selected work, and project inquiry form.
 
 ## Live website
 
@@ -17,15 +17,15 @@ https://vsworks.vercel.app/
 
 ## Visual system
 
-The interface uses a black-and-white palette and a shared, visible grid. Color is reserved for custom SVG artwork that represents research, product systems, and selected work.
+The interface uses a dark, red-accented visual system with clear navigation, direct calls to action, and a project inquiry form in the homepage hero.
 
 ## Site sections
 
-- **Home** — studio introduction, selected projects, capabilities, process, and technology stack.
+- **Home** — business-focused introduction, homepage project inquiry form, selected projects, services, process, and technology stack.
 - **Work** — category-filtered project cards and individual case study pages.
-- **Services** — websites, web applications, mobile applications, e-commerce, CMS, and product research.
-- **About** — studio principles, technologies, and the research-to-product approach.
-- **Contact** — project inquiry form with EmailJS and direct email fallback.
+- **Services** — web development, app development, technical support, and technical consultancy.
+- **About** — studio principles, technologies, and a practical approach to business needs.
+- **Start a project** — project inquiry form with EmailJS and direct email fallback.
 
 Project and service content lives in `src/data/projects.ts`, `src/data/services.ts`, and `src/data/process.ts`.
 

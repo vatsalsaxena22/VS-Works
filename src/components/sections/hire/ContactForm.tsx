@@ -3,12 +3,16 @@
 import { useRef, useState, type FormEvent } from "react";
 import emailjs from "@emailjs/browser";
 import { ArrowUpRight } from "lucide-react";
-import Container from "@/components/layout/Container";
 import { services } from "@/data/services";
 
 type FormStatus = "idle" | "sending" | "success" | "error";
 
-export default function ContactForm() {
+interface ContactFormProps {
+  variant?: "page" | "hero";
+}
+
+export default function ContactForm({ variant = "page" }: ContactFormProps) {
+  const compact = variant === "hero";
   const formRef = useRef<HTMLFormElement>(null);
   const [status, setStatus] = useState<FormStatus>("idle");
   const [feedback, setFeedback] = useState("");
@@ -60,34 +64,63 @@ export default function ContactForm() {
   };
 
   return (
-    <section id="project-form" className="scroll-mt-28 pb-24 sm:pb-32" aria-labelledby="project-form-heading">
-      <Container>
-        <div className="grid gap-10 lg:grid-cols-[0.85fr_1.15fr] lg:gap-16">
-          <div className="max-w-xl">
-            <p className="text-[11px] font-medium uppercase tracking-[0.28em] text-white/80">
-              Project inquiry
-            </p>
-            <h2 id="project-form-heading" className="mt-4 text-3xl font-semibold leading-tight tracking-[-0.05em] text-white sm:text-4xl md:text-5xl">
-              Let’s work through your idea.
-            </h2>
-            <p className="mt-5 text-base leading-7 text-zinc-400">
-              A few details will help us understand what you have in mind and
-              how VSW can help move it forward.
-            </p>
-            <a
-              href="mailto:hello@vsworks.dev"
-              className="group mt-7 inline-flex items-center gap-2 text-sm font-medium text-zinc-300 transition hover:text-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
-            >
-              hello@vsworks.dev
-              <ArrowUpRight className="size-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-            </a>
-          </div>
+    <section
+      id="project-form"
+      className={`scroll-mt-28 ${
+        compact ? "" : "border-y border-white/10 bg-[#0d0d0d] py-20 sm:py-28"
+      }`}
+      aria-labelledby="project-form-heading"
+    >
+      <div className={compact ? "" : "mx-auto w-full max-w-7xl px-6 lg:px-10"}>
+        <div className={compact ? "" : "grid gap-10 lg:grid-cols-[0.85fr_1.15fr] lg:gap-16"}>
+          {!compact && (
+            <div className="max-w-xl">
+              <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[#f40009]">
+                Project inquiry
+              </p>
+              <h2
+                id="project-form-heading"
+                className="mt-4 text-3xl font-semibold leading-tight tracking-[-0.05em] text-white sm:text-4xl md:text-5xl"
+              >
+                Let’s work through your idea.
+              </h2>
+              <p className="mt-5 text-base leading-7 text-zinc-400">
+                A few details will help us understand what you have in mind and
+                how VSW can help move it forward.
+              </p>
+              <a
+                href="mailto:hello@vsworks.dev"
+                className="group mt-7 inline-flex items-center gap-2 text-sm font-medium text-zinc-300 transition hover:text-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
+              >
+                hello@vsworks.dev
+                <ArrowUpRight className="size-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+              </a>
+            </div>
+          )}
 
           <form
             ref={formRef}
             onSubmit={sendEmail}
-            className="space-y-5 rounded-[1.5rem] border border-white/[0.09] bg-[#0a0f15] p-5 sm:p-8"
+            className={`space-y-4 rounded-2xl border border-white/10 bg-[#111111] p-5 shadow-2xl shadow-black/30 sm:p-7 ${
+              compact ? "relative" : ""
+            }`}
           >
+            {compact && (
+              <div className="mb-5 border-b border-white/10 pb-5">
+                <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[#f40009]">
+                  Tell us what you need
+                </p>
+                <h2
+                  id="project-form-heading"
+                  className="mt-2 text-2xl font-semibold tracking-tight text-white sm:text-3xl"
+                >
+                  Start a project
+                </h2>
+                <p className="mt-2 text-sm leading-6 text-zinc-400">
+                  A few details. We’ll take it from there.
+                </p>
+              </div>
+            )}
             <div className="grid gap-5 sm:grid-cols-2">
               <div>
                 <label htmlFor="user_name" className="mb-2.5 block text-xs font-medium text-zinc-300">
@@ -100,7 +133,7 @@ export default function ContactForm() {
                   autoComplete="name"
                   required
                   placeholder="Name"
-                  className="w-full rounded-xl border border-white/[0.1] bg-[#080c12] px-4 py-3.5 text-sm text-white placeholder:text-zinc-600 outline-none transition focus:border-white/50 focus:ring-2 focus:ring-white/10"
+                  className="w-full rounded-lg border border-white/10 bg-[#090909] px-4 py-3 text-sm text-white placeholder:text-zinc-600 outline-none transition focus:border-[#f40009]/70 focus:ring-2 focus:ring-[#f40009]/15"
                 />
               </div>
 
@@ -115,7 +148,7 @@ export default function ContactForm() {
                   autoComplete="email"
                   required
                   placeholder="you@example.com"
-                  className="w-full rounded-xl border border-white/[0.1] bg-[#080c12] px-4 py-3.5 text-sm text-white placeholder:text-zinc-600 outline-none transition focus:border-white/50 focus:ring-2 focus:ring-white/10"
+                  className="w-full rounded-lg border border-white/10 bg-[#090909] px-4 py-3 text-sm text-white placeholder:text-zinc-600 outline-none transition focus:border-[#f40009]/70 focus:ring-2 focus:ring-[#f40009]/15"
                 />
               </div>
             </div>
@@ -129,7 +162,7 @@ export default function ContactForm() {
                 name="project_type"
                 defaultValue=""
                 required
-                className="w-full rounded-xl border border-white/[0.1] bg-[#080c12] px-4 py-3.5 text-sm text-zinc-300 outline-none transition focus:border-white/50 focus:ring-2 focus:ring-white/10"
+                className="w-full rounded-lg border border-white/10 bg-[#090909] px-4 py-3 text-sm text-zinc-300 outline-none transition focus:border-[#f40009]/70 focus:ring-2 focus:ring-[#f40009]/15"
               >
                 <option value="" disabled>
                   Choose a starting point
@@ -149,12 +182,12 @@ export default function ContactForm() {
               </label>
               <textarea
                 id="message"
-                rows={5}
+                rows={compact ? 3 : 5}
                 name="message"
-                minLength={12}
+                minLength={compact ? 8 : 12}
                 required
-                placeholder="What problem are you trying to solve? What would a good outcome look like?"
-                className="w-full resize-y rounded-xl border border-white/[0.1] bg-[#080c12] px-4 py-3.5 text-sm leading-6 text-white placeholder:text-zinc-600 outline-none transition focus:border-white/50 focus:ring-2 focus:ring-white/10"
+                placeholder={compact ? "A quick note about your project or challenge..." : "What problem are you trying to solve? What would a good outcome look like?"}
+                className="w-full resize-y rounded-lg border border-white/10 bg-[#090909] px-4 py-3 text-sm leading-6 text-white placeholder:text-zinc-600 outline-none transition focus:border-[#f40009]/70 focus:ring-2 focus:ring-[#f40009]/15"
               />
             </div>
 
@@ -162,15 +195,15 @@ export default function ContactForm() {
               <button
                 type="submit"
                 disabled={status === "sending"}
-                className="group inline-flex min-h-12 w-fit items-center justify-center gap-2 rounded-full bg-white px-6 py-3 text-sm font-semibold text-[#080808] transition hover:bg-zinc-200 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white disabled:cursor-wait disabled:opacity-60"
+                className="group inline-flex min-h-12 w-fit shrink-0 items-center justify-center gap-2 whitespace-nowrap rounded-lg bg-[#f40009] px-6 py-3 text-sm font-semibold text-white transition hover:bg-[#d90008] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#f40009] disabled:cursor-wait disabled:opacity-60"
               >
                 {status === "sending" ? "Sending inquiry…" : "Send inquiry"}
                 {status !== "sending" && (
                   <ArrowUpRight className="size-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                 )}
               </button>
-              <p className="text-xs leading-5 text-zinc-600">
-                Your details are used to respond to this inquiry.
+              <p className="text-xs leading-5 text-zinc-500">
+                No pressure. Just a conversation.
               </p>
             </div>
 
@@ -187,7 +220,7 @@ export default function ContactForm() {
             )}
           </form>
         </div>
-      </Container>
+      </div>
     </section>
   );
 }

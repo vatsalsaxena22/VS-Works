@@ -7,30 +7,31 @@ import Footer from "@/components/layout/Footer";
 import "./globals.css";
 
 const siteUrl = "https://vsworks.vercel.app";
-const siteTitle = "VSW Research & Development | Digital Product Studio";
+const siteTitle = "VS Works | Websites, Apps & Technical Support";
 const siteDescription =
-  "VSW Research & Development explores web technologies and builds thoughtful websites, web applications, and mobile products.";
+  "Web development, app development, technical support, and consultancy for businesses ready to grow.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
     default: siteTitle,
-    template: "%s | VSW R&D",
+    template: "%s | VS Works",
   },
   description: siteDescription,
-  applicationName: "VSW Research & Development",
+  applicationName: "VS Works",
   keywords: [
-    "VSW Research & Development",
+    "VS Works",
     "web development",
     "web applications",
     "mobile apps",
     "digital products",
-    "product research",
+    "technical support",
+    "technical consultancy",
   ],
   openGraph: {
     type: "website",
     url: siteUrl,
-    siteName: "VSW Research & Development",
+    siteName: "VS Works",
     title: siteTitle,
     description: siteDescription,
   },
@@ -40,8 +41,8 @@ export const metadata: Metadata = {
     description: siteDescription,
   },
   icons: {
-    icon: "/imgs/icon.png",
-    apple: "/imgs/icon.png",
+    icon: "/imgs/logo.png",
+    apple: "/imgs/logo.png",
   },
 };
 

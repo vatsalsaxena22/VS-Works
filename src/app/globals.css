@@ -1,3 +1,4 @@
+
 @import "tailwindcss";
 @import "tw-animate-css";
 @import "shadcn/tailwind.css";
@@ -50,94 +51,132 @@
 
 :root {
   color-scheme: dark;
-  --background: #050505;
-  --foreground: #f5f5f5;
 
-  --card: #0b0b0b;
-  --card-foreground: #f5f5f5;
+  --background: #080808;
+  --foreground: #ffffff;
 
-  --popover: #0b0b0b;
-  --popover-foreground: #f5f5f5;
+  --primary: #f40009;
+  --primary-foreground: #ffffff;
 
-  --primary: #f5f5f5;
-  --primary-foreground: #050505;
+  --secondary: #1a1a1a;
+  --secondary-foreground: #ffffff;
 
-  --secondary: #171717;
-  --secondary-foreground: #f5f5f5;
+  --card: #141414;
+  --card-foreground: #ffffff;
 
-  --muted: #171717;
+  --popover: #141414;
+  --popover-foreground: #ffffff;
+
+  --muted: #1c1c1c;
   --muted-foreground: #a3a3a3;
 
-  --accent: #222222;
-  --accent-foreground: #f5f5f5;
+  --accent: #252525;
+  --accent-foreground: #ffffff;
 
-  --destructive: #d4d4d8;
+  --destructive: #ff3333;
 
-  --border: rgb(255 255 255 / 12%);
-  --input: rgb(255 255 255 / 16%);
-  --ring: #ffffff;
+  --border: rgb(255 255 255 / 10%);
+  --input: rgb(255 255 255 / 14%);
+  --ring: #f40009;
 
-  --chart-1: #f5f5f5;
-  --chart-2: #c4c4c4;
-  --chart-3: #929292;
-  --chart-4: #606060;
-  --chart-5: #303030;
+  --chart-1: #f40009;
+  --chart-2: #ff5252;
+  --chart-3: #ff8585;
+  --chart-4: #777777;
+  --chart-5: #383838;
 
-  --radius: 1rem;
+  --radius: 0.875rem;
 
-  --sidebar: #0b0b0b;
-  --sidebar-foreground: #f5f5f5;
+  --sidebar: #101010;
+  --sidebar-foreground: #ffffff;
 
-  --sidebar-primary: #f5f5f5;
-  --sidebar-primary-foreground: #050505;
+  --sidebar-primary: #f40009;
+  --sidebar-primary-foreground: #ffffff;
 
-  --sidebar-accent: #171717;
-  --sidebar-accent-foreground: #f5f5f5;
+  --sidebar-accent: #202020;
+  --sidebar-accent-foreground: #ffffff;
 
-  --sidebar-border: rgb(255 255 255 / 12%);
-  --sidebar-ring: #ffffff;
+  --sidebar-border: rgb(255 255 255 / 10%);
+  --sidebar-ring: #f40009;
 }
-
 
 @layer base {
   * {
     @apply border-border outline-ring/50;
   }
-  body {
-    @apply bg-background text-foreground;
-    min-width: 320px;
-  }
+
   html {
     @apply font-sans;
     scroll-behavior: smooth;
     scroll-padding-top: 6rem;
+    background: var(--background);
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    min-width: 320px;
+    overflow-x: hidden;
+  }
+
+  button, a {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  button {
+    cursor: pointer;
+  }
+
+  ::selection {
+    background: #f40009;
+    color: #ffffff;
+  }
+
+  :focus-visible {
+    outline: 2px solid #f40009;
+    outline-offset: 3px;
   }
 }
 
+/* Section Backgrounds */
+
 main > section {
-  background-color: #050505;
+  position: relative;
+  background-color: #080808;
 }
 
 main > section:nth-of-type(odd) {
   background-image:
-    linear-gradient(to right, rgb(255 255 255 / 7%) 1px, transparent 1px),
-    linear-gradient(to bottom, rgb(255 255 255 / 7%) 1px, transparent 1px);
-  background-size: 56px 56px;
-  background-position: center top;
+    radial-gradient(
+      ellipse at 50% 0%,
+      rgb(244 0 9 / 7%),
+      transparent 65%
+    );
 }
 
 main > section:nth-of-type(even) {
-  background-image: none;
+  background: #0d0d0d;
 }
 
-::selection {
-  background: #dcefff;
-  color: #070a0f;
+/* Brand Utilities */
+
+.text-brand {
+  color: #f40009;
 }
 
-:focus-visible {
-  outline-color: #dcefff;
+.bg-brand {
+  background-color: #f40009;
 }
+
+.border-brand {
+  border-color: #f40009;
+}
+
+.tech-stack-icon {
+  filter: brightness(0) saturate(100%) invert(12%) sepia(99%) saturate(7496%)
+    hue-rotate(354deg) brightness(93%) contrast(118%);
+}
+
+/* Reduced Motion */
 
 @media (prefers-reduced-motion: reduce) {
   html {

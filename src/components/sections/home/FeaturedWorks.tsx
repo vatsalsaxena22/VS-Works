@@ -12,7 +12,7 @@ export default function FeaturedWorks() {
         <FadeIn>
           <div className="mb-12 flex flex-col justify-between gap-6 sm:mb-16 sm:flex-row sm:items-end">
             <div>
-              <p className="text-[11px] font-medium uppercase tracking-[0.28em] text-white/80">
+              <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[#f40009]">
                 Selected work
               </p>
               <h2
@@ -24,7 +24,7 @@ export default function FeaturedWorks() {
             </div>
             <Link
               href="/works"
-              className="group inline-flex items-center gap-2 text-sm text-zinc-400 transition hover:text-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
+              className="group inline-flex items-center gap-2 text-sm text-zinc-400 transition hover:text-[#f40009] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#f40009]"
             >
               Browse all work
               <ArrowUpRight className="size-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />

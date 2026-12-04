@@ -6,16 +6,22 @@ export default function WorksHero() {
       <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_78%_20%,rgba(255,255,255,0.055),transparent_42%),radial-gradient(ellipse_at_20%_10%,rgba(255,255,255,0.04),transparent_42%)]" />
       <Container>
         <div className="relative z-10 max-w-4xl">
-          <p className="text-[11px] font-medium uppercase tracking-[0.28em] text-white/80">
-            Selected work
+          <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[#f40009]">
+            Client Work & Projects
           </p>
+
           <h1 className="mt-6 text-[clamp(3rem,7.2vw,6rem)] font-semibold leading-[1.02] tracking-[-0.06em] text-white">
-            Thoughtful ideas, built into digital experiences.
+            Real projects.
+            <br />
+            <span className="text-zinc-500">Real businesses.</span>
+            <br />
+            Built to perform.
           </h1>
+
           <p className="mt-8 max-w-3xl text-base leading-8 text-zinc-400 sm:text-lg">
-            A selection of websites, interfaces, and products. Each project
-            starts with a different challenge and a chance to make something
-            more useful.
+            Explore websites, web applications, and digital solutions we've
+            developed for real clients and businesses — built to solve
+            practical challenges, support growth, and deliver results.
           </p>
         </div>
       </Container>
