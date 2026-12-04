@@ -29,10 +29,9 @@ export default function ServicesGrid() {
         </div>
 
         <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
-          {services.map((service, index) => (
+          {services.map((service) => (
             <ServiceCard
               key={service.title}
-              number={String(index + 1).padStart(2, "0")}
               {...service}
             />
           ))}
