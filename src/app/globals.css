@@ -171,10 +171,6 @@ main > section:nth-of-type(even) {
   border-color: #f40009;
 }
 
-.tech-stack-icon {
-  filter: brightness(0) saturate(100%) invert(12%) sepia(99%) saturate(7496%)
-    hue-rotate(354deg) brightness(93%) contrast(118%);
-}
 
 /* Reduced Motion */
 

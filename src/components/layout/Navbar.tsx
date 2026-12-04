@@ -87,7 +87,7 @@ export default function Navbar() {
             width={42}
             height={42}
             priority
-            className="rounded object-cover transition-transform duration-300 group-hover:scale-105"
+            className="rounded-sm object-cover transition-transform duration-300 group-hover:scale-105"
           />
           <span className="text-xl font-extrabold uppercase leading-none tracking-[-0.065em] text-white sm:text-2xl">
             VS Works
@@ -123,7 +123,7 @@ export default function Navbar() {
         {/* Desktop CTA */}
         <div className="hidden md:block">
           <Link
-            href="/hire"
+            href="/contact"
             className="group inline-flex min-h-10 items-center gap-3 rounded-lg bg-[#f40009] px-5 py-2.5 text-[13px] font-semibold text-white transition-all duration-300 hover:bg-[#d90008] hover:shadow-[0_0_25px_rgba(244,0,9,0.2)] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#f40009]"
           >
             Let's talk
@@ -229,7 +229,7 @@ export default function Navbar() {
             </p>
 
             <Link
-              href="/hire"
+              href="/contact"
               tabIndex={menuOpen ? 0 : -1}
               onClick={closeMenu}
               className="group flex min-h-12 items-center justify-between rounded-lg bg-[#f40009] px-5 py-3 text-sm font-semibold text-white transition hover:bg-[#d90008] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#f40009]"

@@ -1,6 +1,5 @@
-import HireHero from "@/components/sections/hire/HireHero";
-import ContactMethods from "@/components/sections/hire/ContactMethods";
-import ContactForm from "@/components/sections/hire/ContactForm";
+import ContactHero from "@/components/sections/contact/ContactHero";
+import ContactForm from "@/components/sections/contact/ContactForm";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
@@ -9,11 +8,10 @@ export const metadata: Metadata = {
     "Tell VS Works about your website, app, or technical support needs.",
 };
 
-export default function HirePage() {
+export default function contactPage() {
   return (
     <main id="main" className="bg-transparent text-foreground">
-      <HireHero />
-      <ContactMethods />
+      <ContactHero />
       <ContactForm />
     </main>
   );

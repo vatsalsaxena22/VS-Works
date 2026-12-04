@@ -1,8 +1,8 @@
 import Hero from "@/components/sections/home/Hero";
 import FeaturedWorks from "@/components/sections/home/FeaturedWorks";
 import ServicesGrid from "@/components/sections/services/ServicesGrid";
-import ProcessPreview from "@/components/sections/home/ProcessPreview";
 import TechStack from "@/components/sections/home/TechStack";
+import Approach from "@/components/sections/home/Approach";
 import CTA from "@/components/sections/home/CTA";
 
 export default function HomePage() {
@@ -12,7 +12,7 @@ export default function HomePage() {
       <FeaturedWorks />
       <ServicesGrid />
       <TechStack />
-      <ProcessPreview />
+      <Approach />
       <CTA />
     </main>
   );

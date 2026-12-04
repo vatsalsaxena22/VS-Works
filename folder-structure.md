@@ -4,7 +4,7 @@
 src/
 ├── app/
 │   ├── about/page.tsx
-│   ├── hire/page.tsx
+│   ├── contact/page.tsx
 │   ├── services/page.tsx
 │   ├── works/
 │   │   ├── [slug]/page.tsx
@@ -18,7 +18,7 @@ src/
 │   ├── layout/
 │   └── sections/
 │       ├── about/
-│       ├── hire/
+│       ├── contact/
 │       ├── home/
 │       ├── services/
 │       └── works/

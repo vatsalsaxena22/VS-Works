@@ -21,27 +21,35 @@
       <feGaussianBlur stdDeviation="18"/>
     </filter>
   </defs>
-  <path d="M207 168h546" stroke="url(#flow)" stroke-width="3" stroke-linecap="round" stroke-dasharray="4 9" opacity=".8"/>
-  <path d="M207 168h546" stroke="url(#flow)" stroke-width="15" stroke-linecap="round" opacity=".34" filter="url(#blur)"/>
+  <path d="M207 151h546" stroke="url(#flow)" stroke-width="3" stroke-linecap="round" stroke-dasharray="4 9" opacity=".8"/>
+  <path d="M207 151h546" stroke="url(#flow)" stroke-width="15" stroke-linecap="round" opacity=".34" filter="url(#blur)"/>
   <rect x="86" y="64" width="236" height="208" rx="26" fill="#101010" stroke="url(#tileOne)" stroke-opacity=".8" stroke-width="2"/>
   <rect x="365" y="64" width="236" height="208" rx="26" fill="#101010" stroke="url(#tileTwo)" stroke-opacity=".8" stroke-width="2"/>
   <rect x="644" y="64" width="236" height="208" rx="26" fill="#101010" stroke="url(#tileThree)" stroke-opacity=".8" stroke-width="2"/>
-  <circle cx="204" cy="130" r="30" fill="url(#tileOne)" fill-opacity=".22"/>
-  <circle cx="204" cy="130" r="16" stroke="#FF8585" stroke-width="2"/>
-  <path d="M204 119v11l8 5" stroke="#FF8585" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="153" y="184" width="103" height="7" rx="3.5" fill="#fff" fill-opacity=".78"/>
-  <rect x="153" y="201" width="142" height="5" rx="2.5" fill="#fff" fill-opacity=".24"/>
-  <rect x="153" y="215" width="117" height="5" rx="2.5" fill="#fff" fill-opacity=".15"/>
-  <circle cx="483" cy="130" r="30" fill="url(#tileTwo)" fill-opacity=".22"/>
-  <path d="m469 132 10-10 8 8 12-13m-12 0h12v12" stroke="#FF8585" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="432" y="184" width="103" height="7" rx="3.5" fill="#fff" fill-opacity=".78"/>
-  <rect x="432" y="201" width="142" height="5" rx="2.5" fill="#fff" fill-opacity=".24"/>
-  <rect x="432" y="215" width="117" height="5" rx="2.5" fill="#fff" fill-opacity=".15"/>
-  <circle cx="762" cy="130" r="30" fill="url(#tileThree)" fill-opacity=".22"/>
-  <path d="M751 130a11 11 0 1 1 4 8m-4 0v-8h8" stroke="#FF5252" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="711" y="184" width="103" height="7" rx="3.5" fill="#fff" fill-opacity=".78"/>
-  <rect x="711" y="201" width="142" height="5" rx="2.5" fill="#fff" fill-opacity=".24"/>
-  <rect x="711" y="215" width="117" height="5" rx="2.5" fill="#fff" fill-opacity=".15"/>
-  <circle cx="344" cy="168" r="5" fill="#FF8585"/>
-  <circle cx="623" cy="168" r="5" fill="#FF8585"/>
+  <circle cx="204" cy="127" r="31" fill="url(#tileOne)" fill-opacity=".18"/>
+  <path d="M191 111h23l8 8v26h-31v-34Z" fill="#111" stroke="#FF8585" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M214 111v9h8m-23 7h15m-15 7h15m-15 7h9" stroke="#FF8585" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="220" cy="143" r="11" fill="#111" stroke="#FF8585" stroke-width="2"/>
+  <path d="m228 151 7 7" stroke="#FF8585" stroke-width="3" stroke-linecap="round"/>
+  <text x="204" y="190" fill="#fff" fill-opacity=".82" font-family="Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="2" text-anchor="middle">EXPLORE</text>
+  <rect x="153" y="204" width="103" height="5" rx="2.5" fill="#fff" fill-opacity=".3"/>
+  <rect x="164" y="217" width="81" height="4" rx="2" fill="#fff" fill-opacity=".15"/>
+  <circle cx="483" cy="127" r="31" fill="url(#tileTwo)" fill-opacity=".18"/>
+  <rect x="462" y="110" width="42" height="32" rx="5" fill="#111" stroke="#FF8585" stroke-width="2"/>
+  <path d="M462 119h42m-31-5h1m5 0h1" stroke="#FF8585" stroke-width="1.6" stroke-linecap="round"/>
+  <rect x="469" y="126" width="11" height="9" rx="2" fill="#FF8585" fill-opacity=".68"/>
+  <rect x="484" y="126" width="13" height="4" rx="2" fill="#FF8585" fill-opacity=".32"/>
+  <rect x="484" y="132" width="13" height="3" rx="1.5" fill="#FF8585" fill-opacity=".2"/>
+  <text x="483" y="190" fill="#fff" fill-opacity=".82" font-family="Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="2" text-anchor="middle">PROTOTYPE</text>
+  <rect x="432" y="204" width="103" height="5" rx="2.5" fill="#fff" fill-opacity=".3"/>
+  <rect x="443" y="217" width="81" height="4" rx="2" fill="#fff" fill-opacity=".15"/>
+  <circle cx="762" cy="127" r="31" fill="url(#tileThree)" fill-opacity=".18"/>
+  <path d="m750 118-10 9 10 9m24-18 10 9-10 9m-8-13-8 9" stroke="#FF5252" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="785" cy="143" r="10" fill="#111" stroke="#FF8585" stroke-width="1.5"/>
+  <path d="m780 143 3 3 6-7" stroke="#FF8585" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="762" y="190" fill="#fff" fill-opacity=".82" font-family="Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="2" text-anchor="middle">BUILD</text>
+  <rect x="711" y="204" width="103" height="5" rx="2.5" fill="#fff" fill-opacity=".3"/>
+  <rect x="722" y="217" width="81" height="4" rx="2" fill="#fff" fill-opacity=".15"/>
+  <circle cx="344" cy="151" r="5" fill="#FF8585"/>
+  <circle cx="623" cy="151" r="5" fill="#FF8585"/>
 </svg>

@@ -22,7 +22,7 @@ export default function CTA() {
                 your ideas into reliable digital solutions.
               </p>
               <Link
-                href="/hire"
+                href="/contact"
                 className="group mt-8 inline-flex min-h-12 items-center gap-3 rounded-lg bg-[#f40009] px-6 py-3 text-sm font-semibold text-white transition hover:bg-[#d90008] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#f40009]"
               >
                 Let's discuss your project

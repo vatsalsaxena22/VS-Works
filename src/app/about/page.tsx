@@ -1,6 +1,5 @@
 import AboutHero from "@/components/sections/about/AboutHero";
 import AboutIntro from "@/components/sections/about/AboutIntro";
-import Ecosystem from "@/components/sections/about/Ecosystem";
 import TechStack from "@/components/sections/home/TechStack";
 import type { Metadata } from "next";
 
@@ -16,7 +15,6 @@ export default function AboutPage() {
       <AboutHero />
       <AboutIntro />
       <TechStack />
-      <Ecosystem />
     </main>
   );
 }

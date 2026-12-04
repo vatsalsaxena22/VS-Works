@@ -21,11 +21,11 @@ The interface uses a dark, red-accented visual system with clear navigation, dir
 
 ## Site sections
 
-- **Home** — business-focused introduction, homepage project inquiry form, selected projects, services, process, and technology stack.
-- **Work** — category-filtered project cards and individual case study pages.
-- **Services** — web development, app development, technical support, and technical consultancy.
-- **About** — studio principles, technologies, and a practical approach to business needs.
-- **Start a project** — project inquiry form with EmailJS and direct email fallback.
+- **Home** - business-focused introduction, homepage project inquiry form, selected projects, services, process, and technology stack.
+- **Work** - category-filtered project cards and individual case study pages.
+- **Services** - web development, app development, technical support, and technical consultancy.
+- **About** - studio principles, technologies, and a practical approach to business needs.
+- **Start a project** - project inquiry form with EmailJS and direct email fallback.
 
 Project and service content lives in `src/data/projects.ts`, `src/data/services.ts`, and `src/data/process.ts`.
 
@@ -50,7 +50,7 @@ NEXT_PUBLIC_EMAILJS_PUBLIC_KEY=your_public_key
 
 The EmailJS template should include `user_name`, `user_email`, and `message`. The selected project type is added to the start of `message` so existing templates continue to receive it.
 
-If EmailJS is not configured, the form displays a message directing visitors to `hello@vsworks.dev`.
+If EmailJS is not configured, the form displays a message directing visitors to `vatsalsaxena22@gmail.com`.
 
 ## Production
 

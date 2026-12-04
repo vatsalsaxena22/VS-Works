@@ -1,6 +1,6 @@
 import ServicesHero from "@/components/sections/services/ServicesHero";
 import ServicesGrid from "@/components/sections/services/ServicesGrid";
-import Process from "@/components/sections/services/Process";
+import Approach from "@/components/sections/home/Approach";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
@@ -14,7 +14,7 @@ export default function ServicesPage() {
     <main id="main" className="bg-transparent text-foreground">
       <ServicesHero />
       <ServicesGrid />
-      <Process />
+      <Approach />
     </main>
   );
 }

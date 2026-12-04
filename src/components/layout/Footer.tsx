@@ -1,26 +1,26 @@
-
 import Image from "next/image";
 import Link from "next/link";
-import {
-  ArrowUpRight,
-  Mail,
-  Phone,
-} from "lucide-react";
+import { ArrowUpRight, Mail, Phone } from "lucide-react";
 
-const phoneNumber = "+91XXXXXXXXXX";
-const whatsappNumber = "91XXXXXXXXXX";
-const email = "hello@vsworks.dev";
+const phoneNumber = "+919956304705";
+const whatsappNumber = "919956304705";
+const email = "vatsalsaxena22@gmail.com";
 
 const navLinks = [
   { name: "Work", href: "/works" },
   { name: "Services", href: "/services" },
   { name: "About", href: "/about" },
-  { name: "Contact", href: "/hire" },
+  { name: "Contact", href: "/contact" },
 ];
 
-function WhatsAppIcon({ className = "size-5" }: { className?: string }) {
+function WhatsAppIcon({ className = "size-4" }: { className?: string }) {
   return (
-    <svg viewBox="0 0 24 24" fill="currentColor" className={className} aria-hidden="true">
+    <svg
+      viewBox="0 0 24 24"
+      fill="currentColor"
+      className={className}
+      aria-hidden="true"
+    >
       <path d="M20.52 3.48A11.8 11.8 0 0 0 12.12 0C5.58 0 .25 5.33.25 11.88c0 2.1.55 4.15 1.6 5.96L.15 24l6.31-1.65a11.9 11.9 0 0 0 5.66 1.44h.01c6.54 0 11.87-5.33 11.87-11.88 0-3.17-1.23-6.15-3.48-8.43ZM12.13 21.8a9.9 9.9 0 0 1-5.04-1.38l-.36-.21-3.75.98 1-3.65-.24-.38a9.88 9.88 0 1 1 8.39 4.64Zm5.42-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.46-.89-.8-1.49-1.78-1.67-2.08-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.49s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.3 1.27.49 1.7.62.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.42.25-.7.25-1.3.17-1.42-.07-.13-.27-.2-.57-.35Z" />
     </svg>
   );
@@ -28,7 +28,12 @@ function WhatsAppIcon({ className = "size-5" }: { className?: string }) {
 
 function LinkedInIcon() {
   return (
-    <svg viewBox="0 0 24 24" fill="currentColor" className="size-4" aria-hidden="true">
+    <svg
+      viewBox="0 0 24 24"
+      fill="currentColor"
+      className="size-4"
+      aria-hidden="true"
+    >
       <path d="M20.45 2H3.55C2.69 2 2 2.68 2 3.52v16.96c0 .84.69 1.52 1.55 1.52h16.9c.86 0 1.55-.68 1.55-1.52V3.52c0-.84-.69-1.52-1.55-1.52ZM8.01 18.45H5.04V9h2.97v9.45ZM6.52 7.71a1.72 1.72 0 1 1 0-3.44 1.72 1.72 0 0 1 0 3.44Zm12 10.74h-2.96v-4.6c0-1.1-.02-2.51-1.53-2.51-1.53 0-1.76 1.2-1.76 2.43v4.68H9.31V9h2.84v1.29h.04c.4-.75 1.36-1.53 2.8-1.53 3 0 3.53 1.97 3.53 4.54v5.15Z" />
     </svg>
   );
@@ -36,7 +41,14 @@ function LinkedInIcon() {
 
 function InstagramIcon() {
   return (
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" className="size-4" aria-hidden="true">
+    <svg
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.8"
+      className="size-4"
+      aria-hidden="true"
+    >
       <rect x="3" y="3" width="18" height="18" rx="5" />
       <circle cx="12" cy="12" r="4" />
       <circle cx="17.5" cy="6.5" r=".8" fill="currentColor" stroke="none" />
@@ -46,7 +58,12 @@ function InstagramIcon() {
 
 function GitHubIcon() {
   return (
-    <svg viewBox="0 0 24 24" fill="currentColor" className="size-4" aria-hidden="true">
+    <svg
+      viewBox="0 0 24 24"
+      fill="currentColor"
+      className="size-4"
+      aria-hidden="true"
+    >
       <path
         fillRule="evenodd"
         clipRule="evenodd"
@@ -82,125 +99,161 @@ const socialLinks = [
 export default function Footer() {
   return (
     <>
-      <footer className="relative overflow-hidden border-t border-white/8 bg-background">
-        <div className="mx-auto max-w-7xl px-5 py-16 sm:px-8 md:py-20 lg:px-10">
-          <div className="grid gap-14 border-b border-white/8 pb-14 lg:grid-cols-[1.2fr_0.8fr]">
+      <footer className="relative isolate overflow-hidden border-t border-white/10 bg-[#080808]">
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute -right-40 top-0 -z-10 size-[28rem] rounded-full bg-[#f40009]/[0.07] blur-[130px]"
+        />
+
+        <div className="mx-auto max-w-7xl px-5 py-12 sm:px-8 sm:py-16 lg:px-10 lg:py-20">
+          {/* Four columns */}
+          <div className="grid grid-cols-2 gap-x-6 gap-y-12 sm:gap-x-10 lg:grid-cols-4 lg:gap-10">
+            {/* 1. Brand & Socials */}
             <div>
-              <Link href="/" className="inline-flex flex-col items-start">
-                <Image
-                  src="/imgs/logo.png"
-                  alt="VS Works"
-                  width={120}
-                  height={120}
-                  className="size-16 rounded object-cover sm:size-20"
-                />
-                <span className="mt-3 text-[10px] font-medium uppercase tracking-[0.18em] text-zinc-500">
+              <Link
+                href="/"
+                aria-label="VS Works home"
+                className="group inline-flex flex-col items-start"
+              >
+                <div className="flex items-center gap-2.5">
+                  <Image
+                    src="/imgs/logo.png"
+                    alt="VS Works"
+                    width={120}
+                    height={120}
+                    className="size-12 rounded-md border border-white/10 object-cover sm:size-14"
+                  />
+                  <span className="text-2xl font-bold tracking-tight text-white transition sm:text-3xl">
+                    VS Works
+                  </span>
+                </div>
+                <span className="mt-2 text-[9px] font-medium uppercase tracking-[0.17em] text-zinc-500 sm:text-[10px]">
                   Research & Development
                 </span>
               </Link>
 
-              <h2 className="mt-8 max-w-xl text-3xl font-semibold leading-tight tracking-[-0.04em] text-white sm:text-4xl md:text-5xl">
-                Have a business challenge?{" "}
-                <span className="text-zinc-500">Let's solve it.</span>
-              </h2>
+              <p className="mt-5 max-w-xs text-xs leading-6 text-zinc-400 sm:text-sm">
+                Building digital experiences and technology that move businesses
+                forward.
+              </p>
 
-              <Link
-                href="/hire"
-                className="group mt-7 inline-flex min-h-12 items-center gap-3 rounded-lg bg-[#f40009] px-5 py-3 text-sm font-semibold text-white transition hover:bg-[#d90008] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#f40009]"
-              >
-                Talk through an idea
-                <ArrowUpRight className="size-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-              </Link>
-            </div>
-
-            <div className="grid gap-10 sm:grid-cols-2 lg:justify-items-end">
-              <div className="w-full lg:max-w-44">
-                <p className="mb-5 text-[11px] font-semibold uppercase tracking-[0.18em] text-zinc-500">
-                  Explore
-                </p>
-                <nav aria-label="Footer navigation" className="flex flex-col gap-4">
-                  {navLinks.map((link) => (
-                    <Link
-                      key={link.href}
-                      href={link.href}
-                      className="w-fit text-sm text-zinc-400 transition hover:text-white"
-                    >
-                      {link.name}
-                    </Link>
-                  ))}
-                </nav>
-              </div>
-
-              <div className="w-full lg:max-w-52">
-                <p className="mb-5 text-[11px] font-semibold uppercase tracking-[0.18em] text-zinc-500">
-                  Get in touch
-                </p>
-                <div className="flex flex-col gap-4">
+              <div className="mt-6 flex items-center gap-2">
+                {socialLinks.map(({ name, href, icon: Icon }) => (
                   <a
-                    href={`tel:${phoneNumber}`}
-                    className="flex items-center gap-3 text-sm text-zinc-400 transition hover:text-white"
-                  >
-                    <Phone className="size-4 text-[#f40009]" />
-                    {phoneNumber}
-                  </a>
-                  <a
-                    href={`mailto:${email}`}
-                    className="flex items-center gap-3 text-sm text-zinc-400 transition hover:text-white"
-                  >
-                    <Mail className="size-4 text-[#f40009]" />
-                    {email}
-                  </a>
-                  <a
-                    href={`https://wa.me/${whatsappNumber}`}
+                    key={name}
+                    href={href}
                     target="_blank"
                     rel="noreferrer"
-                    className="flex items-center gap-3 text-sm text-zinc-400 transition hover:text-white"
+                    aria-label={name}
+                    title={name}
+                    className="flex size-9 items-center justify-center rounded-lg border border-white/10 text-zinc-400 transition hover:border-[#f40009]/50 hover:bg-[#f40009]/10 hover:text-white"
                   >
-                    <WhatsAppIcon className="size-4 text-[#f40009]" />
-                    Chat on WhatsApp
+                    <Icon />
                   </a>
-                </div>
-
-                <div className="mt-8">
-                  <p className="mb-4 text-[11px] font-semibold uppercase tracking-[0.18em] text-zinc-500">
-                    Follow us
-                  </p>
-                  <div className="flex items-center gap-2">
-                    {socialLinks.map(({ name, href, icon: Icon }) => (
-                      <a
-                        key={name}
-                        href={href}
-                        target="_blank"
-                        rel="noreferrer"
-                        aria-label={name}
-                        title={name}
-                        className="flex size-10 items-center justify-center rounded-lg border border-white/10 text-zinc-400 transition hover:border-[#f40009]/50 hover:bg-[#f40009]/10 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#f40009]"
-                      >
-                        <Icon className="size-4" />
-                      </a>
-                    ))}
-                  </div>
-                </div>
+                ))}
               </div>
+            </div>
+
+            {/* 2. Explore */}
+            <div>
+              <h3 className="mb-6 text-xs font-semibold uppercase tracking-[0.16em] text-white">
+                Explore
+              </h3>
+              <nav
+                aria-label="Footer navigation"
+                className="flex flex-col gap-4"
+              >
+                {navLinks.map((link) => (
+                  <Link
+                    key={link.href}
+                    href={link.href}
+                    className="w-fit text-sm text-zinc-400 transition hover:translate-x-1 hover:text-white"
+                  >
+                    {link.name}
+                  </Link>
+                ))}
+              </nav>
+            </div>
+
+            {/* 3. Get in touch */}
+            <div>
+              <h3 className="mb-6 text-xs font-semibold uppercase tracking-[0.16em] text-white">
+                Get in touch
+              </h3>
+              <div className="flex flex-col gap-5">
+                <a
+                  href={`tel:${phoneNumber}`}
+                  className="flex items-start gap-2.5 text-xs leading-5 text-zinc-400 transition hover:text-white sm:text-sm"
+                >
+                  <Phone className="mt-0.5 size-4 shrink-0 text-[#f40009]" />
+                  <span className="break-all">{phoneNumber}</span>
+                </a>
+                <a
+                  href={`mailto:${email}`}
+                  className="flex items-start gap-2.5 text-xs leading-5 text-zinc-400 transition hover:text-white sm:text-sm"
+                >
+                  <Mail className="mt-0.5 size-4 shrink-0 text-[#f40009]" />
+                  <span className="break-all">{email}</span>
+                </a>
+                <a
+                  href={`https://wa.me/${whatsappNumber}`}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="flex items-center gap-2.5 text-xs text-zinc-400 transition hover:text-white sm:text-sm"
+                >
+                  <WhatsAppIcon className="size-4 shrink-0 text-[#f40009]" />
+                  Chat on WhatsApp
+                </a>
+              </div>
+            </div>
+
+            {/* 4. CTA */}
+            <div className="col-span-2 rounded-2xl border border-white/10 bg-white/[0.025] p-5 sm:p-6 lg:col-span-1 lg:border-0 lg:bg-transparent lg:p-0">
+              <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[#f40009]">
+                Have something in mind?
+              </p>
+
+              <h3 className="mt-4 text-2xl font-semibold leading-tight tracking-[-0.045em] text-white sm:text-3xl">
+                Let's build something great.
+              </h3>
+
+              <p className="mt-3 text-sm leading-6 text-zinc-400">
+                Tell us about your idea. Let's find the right solution for your
+                business.
+              </p>
+
+              <Link
+                href="/contact"
+                className="group mt-6 inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-lg bg-[#f40009] px-4 py-3 text-sm font-semibold text-white transition hover:bg-[#d90008] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#f40009]"
+              >
+                Let's discuss
+                <ArrowUpRight className="size-4 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
+              </Link>
             </div>
           </div>
 
-          <div className="flex flex-col gap-4 pt-7 text-xs text-zinc-600 sm:flex-row sm:items-center sm:justify-between">
+          {/* Bottom bar */}
+          <div className="mt-12 flex flex-col gap-3 border-t border-white/10 pt-6 text-[11px] leading-5 text-zinc-500 sm:mt-16 sm:flex-row sm:items-center sm:justify-between sm:text-xs">
             <p>© {new Date().getFullYear()} VS Works. All rights reserved.</p>
-            <p>Web Development · App Development · Technical Consultancy</p>
+            <p>
+              Web Development <span className="mx-1 text-[#f40009]">·</span>
+              App Development <span className="mx-1 text-[#f40009]">·</span>
+              Technical Consultancy
+            </p>
           </div>
         </div>
       </footer>
 
+      {/* Floating WhatsApp */}
       <a
         href={`https://wa.me/${whatsappNumber}`}
         target="_blank"
         rel="noreferrer"
         aria-label="Chat with VS Works on WhatsApp"
         title="Chat on WhatsApp"
-        className="fixed bottom-5 right-5 z-50 flex size-14 items-center justify-center rounded-full bg-[#f40009] text-white transition hover:scale-105 hover:bg-[#d90008] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#f40009] sm:bottom-7 sm:right-7"
+        className="fixed bottom-5 right-5 z-50 flex size-13 items-center justify-center rounded-full bg-[#f40009] text-white shadow-[0_4px_30px_#f4000940] transition hover:scale-105 hover:bg-[#d90008] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#f40009] sm:bottom-7 sm:right-7 sm:size-14"
       >
-        <WhatsAppIcon className="size-7" />
+        <WhatsAppIcon className="size-6 sm:size-7" />
       </a>
     </>
   );

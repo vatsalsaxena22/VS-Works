@@ -1,6 +1,7 @@
 import WorksHero from "@/components/sections/works/WorksHero";
 import WorksGrid from "@/components/sections/works/WorksGrid";
 import type { Metadata } from "next";
+import CTA from "@/components/sections/home/CTA";
 
 export const metadata: Metadata = {
   title: "Selected work",
@@ -13,6 +14,7 @@ export default function WorksPage() {
     <main id="main" className="bg-transparent text-foreground">
       <WorksHero />
       <WorksGrid />
+      <CTA />
     </main>
   );
 }

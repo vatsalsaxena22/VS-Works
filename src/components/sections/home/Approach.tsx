@@ -41,11 +41,11 @@ export default function Ecosystem() {
               id="pillars-heading"
               className="mt-4 text-4xl font-semibold leading-tight tracking-[-0.05em] text-white sm:text-5xl md:text-6xl"
             >
-              Understand. Build. Support.
+              Explore. Prototype. Build.
             </h2>
             <p className="mt-5 max-w-2xl text-base leading-7 text-zinc-400">
-              We get to know your goals, build a solution that fits, and help
-              keep it working as your business grows.
+              We understand your needs, test promising ideas with prototypes,
+              and build a polished product ready to grow.
             </p>
           </div>
           <div className="relative mx-auto aspect-[2.7/1] w-full max-w-[480px] md:justify-self-end">

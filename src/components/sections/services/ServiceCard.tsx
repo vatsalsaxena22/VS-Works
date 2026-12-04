@@ -19,7 +19,7 @@ export default function ServiceCard({
 }: ServiceCardProps) {
   return (
     <Link
-      href="/hire#project-form"
+      href="/contact#project-form"
       className="group flex h-full flex-col overflow-hidden rounded-2xl border border-white/10 bg-[#141414] transition duration-300 hover:-translate-y-1 hover:border-[#f40009]/40 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#f40009]"
     >
       <div className="relative aspect-[16/10] overflow-hidden bg-[#1c1c1c]">

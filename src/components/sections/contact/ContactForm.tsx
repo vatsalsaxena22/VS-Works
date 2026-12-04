@@ -29,7 +29,7 @@ export default function ContactForm({ variant = "page" }: ContactFormProps) {
     if (!serviceId || !templateId || !publicKey) {
       setStatus("error");
       setFeedback(
-        "The inquiry form is not configured right now. Please email hello@vsworks.dev instead.",
+        "The inquiry form is not configured right now. Please email vatsalsaxena22@gmail.com instead.",
       );
       return;
     }
@@ -58,7 +58,7 @@ export default function ContactForm({ variant = "page" }: ContactFormProps) {
     } catch {
       setStatus("error");
       setFeedback(
-        "We couldn’t send your inquiry. Please try again or email hello@vsworks.dev.",
+        "We couldn’t send your inquiry. Please try again or email vatsalsaxena22@gmail.com.",
       );
     }
   };
@@ -89,10 +89,10 @@ export default function ContactForm({ variant = "page" }: ContactFormProps) {
                 how VSW can help move it forward.
               </p>
               <a
-                href="mailto:hello@vsworks.dev"
+                href="mailto:vatsalsaxena22@gmail.com"
                 className="group mt-7 inline-flex items-center gap-2 text-sm font-medium text-zinc-300 transition hover:text-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
               >
-                hello@vsworks.dev
+                vatsalsaxena22@gmail.com
                 <ArrowUpRight className="size-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
               </a>
             </div>

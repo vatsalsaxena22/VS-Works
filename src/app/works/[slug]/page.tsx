@@ -167,7 +167,7 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
             </div>
 
             <Link
-              href="/hire"
+              href="/contact"
               className="group inline-flex items-center gap-2 text-sm font-semibold text-white transition hover:text-[#f40009]"
             >
               Start a project
