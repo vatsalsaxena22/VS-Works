@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   description:
     "Tell VS Works about your website, app, or technical support needs.",
   alternates: { canonical: "/contact" },
-  openGraph: { title: "Start a Project | VS Works", description: "Tell VS Works about your website, app, or technical support needs.", url: "/contact", images: [{ url: "/opengraph-image.svg", width: 1200, height: 630, alt: "Start a project with VS Works" }] },
+  openGraph: { siteName: "VS Works", title: "Start a Project | VS Works", description: "Tell VS Works about your website, app, or technical support needs.", url: "/contact", images: [{ url: "/opengraph-image.jpg", width: 1200, height: 630, alt: "Start a project with VS Works" }] },
   twitter: { card: "summary_large_image", title: "Start a Project | VS Works", description: "Tell VS Works about your website, app, or technical support needs." },
 };
 

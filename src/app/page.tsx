@@ -10,8 +10,8 @@ export const metadata: Metadata = {
   title: { absolute: "VS Works | Websites, Apps & Technical Support" },
   description: "Websites, apps and technical expertise that help your business work smarter, serve customers better and grow with confidence.",
   alternates: { canonical: "/" },
-  openGraph: { type: "website", title: "VS Works | Websites, Apps & Technical Support", description: "Websites, apps and technical expertise that help your business work smarter, serve customers better and grow with confidence.", url: "/", images: [{ url: "/opengraph-image.svg", width: 1200, height: 630, alt: "VS Works — Digital studio for ambitious businesses" }] },
-  twitter: { card: "summary_large_image", title: "VS Works | Websites, Apps & Technical Support", description: "Websites, apps and technical expertise that help your business work smarter, serve customers better and grow with confidence.", images: ["/opengraph-image.svg"] },
+  openGraph: { type: "website", siteName: "VS Works", title: "VS Works | Websites, Apps & Technical Support", description: "Websites, apps and technical expertise that help your business work smarter, serve customers better and grow with confidence.", url: "/", images: [{ url: "/opengraph-image.jpg", width: 1200, height: 630, alt: "VS Works — Digital studio for ambitious businesses" }] },
+  twitter: { card: "summary_large_image", title: "VS Works | Websites, Apps & Technical Support", description: "Websites, apps and technical expertise that help your business work smarter, serve customers better and grow with confidence.", images: ["/opengraph-image.jpg"] },
 };
 
 export default function HomePage() {

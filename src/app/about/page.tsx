@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   description:
     "Meet VS Works, a digital partner helping businesses with web development, apps, technical support, and consultancy.",
   alternates: { canonical: "/about" },
-  openGraph: { title: "About VS Works | Digital Studio", description: "Meet the digital partner helping businesses build better websites, apps, and products.", url: "/about", images: [{ url: "/opengraph-image.svg", width: 1200, height: 630, alt: "About VS Works" }] },
+  openGraph: { siteName: "VS Works", title: "About VS Works | Digital Studio", description: "Meet the digital partner helping businesses build better websites, apps, and products.", url: "/about", images: [{ url: "/opengraph-image.jpg", width: 1200, height: 630, alt: "About VS Works" }] },
   twitter: { card: "summary_large_image", title: "About VS Works | Digital Studio", description: "Meet the digital partner helping businesses build better websites, apps, and products." },
 };
 

@@ -28,11 +28,12 @@ export async function generateMetadata({
     alternates: { canonical: `/works/${project.slug}` },
     openGraph: {
       type: "website",
+      siteName: "VS Works",
       title: `${project.title} | VS Works`,
       description: project.description,
       url: `/works/${project.slug}`,
       images: [
-        { url: "/opengraph-image.svg", width: 1200, height: 630, alt: `${project.title} — VS Works` },
+        { url: "/opengraph-image.jpg", width: 1200, height: 630, alt: `${project.title} — VS Works` },
         { url: project.image, alt: project.imageAlt },
       ],
     },
@@ -40,7 +41,7 @@ export async function generateMetadata({
       card: "summary_large_image",
       title: `${project.title} | VS Works`,
       description: project.description,
-      images: ["/opengraph-image.svg"],
+      images: ["/opengraph-image.jpg"],
     },
   };
 }

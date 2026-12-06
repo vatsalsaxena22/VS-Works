@@ -10,7 +10,7 @@ const siteUrl = "https://vsworks.vercel.app";
 const siteTitle = "VS Works | Websites, Apps & Technical Support";
 const siteDescription =
   "Web development, app development, technical support, and consultancy for businesses ready to grow.";
-const socialImage = { url: "/opengraph-image.svg", width: 1200, height: 630, alt: "VS Works — Digital studio for ambitious businesses" };
+const socialImage = { url: "/opengraph-image.jpg", width: 1200, height: 630, alt: "VS Works — Digital studio for ambitious businesses" };
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
