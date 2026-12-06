@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">VS Works — Built for your business</title>
+  <desc id="desc">A dark, vivid red branded social card for the VS Works digital studio.</desc>
+  <defs>
+    <radialGradient id="glow"><stop stop-color="#f40009" stop-opacity=".32"/><stop offset="1" stop-color="#f40009" stop-opacity="0"/></radialGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f40009" stop-opacity=".8"/><stop offset="1" stop-color="#f40009" stop-opacity="0"/></linearGradient>
+  </defs>
+  <path fill="#080808" d="M0 0h1200v630H0z"/>
+  <ellipse cx="990" cy="180" rx="420" ry="360" fill="url(#glow)"/>
+  <ellipse cx="140" cy="610" rx="400" ry="280" fill="url(#glow)" opacity=".6"/>
+  <rect x="76" y="72" width="1048" height="486" rx="24" fill="none" stroke="#ffffff" stroke-opacity=".11"/>
+  <path d="M76 115V96q0-24 24-24h145" fill="none" stroke="url(#line)" stroke-width="2"/>
+  <circle cx="120" cy="144" r="7" fill="#f40009"/>
+  <text x="143" y="151" fill="#d4d4d8" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="700" letter-spacing="3">DIGITAL STUDIO FOR AMBITIOUS BUSINESSES</text>
+  <text x="112" y="300" fill="#ffffff" font-family="Arial,Helvetica,sans-serif" font-size="88" font-weight="700" letter-spacing="-5">Built for your</text>
+  <text x="112" y="398" fill="#f40009" font-family="Arial,Helvetica,sans-serif" font-size="104" font-weight="700" letter-spacing="-6">business.</text>
+  <text x="116" y="466" fill="#a1a1aa" font-family="Arial,Helvetica,sans-serif" font-size="25">Websites · Apps · Technical expertise</text>
+  <path d="M112 510h92" stroke="#f40009" stroke-width="4" stroke-linecap="round"/>
+  <text x="112" y="542" fill="#ffffff" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700" letter-spacing="2">VS WORKS</text>
+  <path d="M875 558 1124 309" stroke="#ffffff" stroke-opacity=".05" stroke-width="1"/>
+</svg>

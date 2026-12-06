@@ -10,6 +10,7 @@ const siteUrl = "https://vsworks.vercel.app";
 const siteTitle = "VS Works | Websites, Apps & Technical Support";
 const siteDescription =
   "Web development, app development, technical support, and consultancy for businesses ready to grow.";
+const socialImage = { url: "/opengraph-image.svg", width: 1200, height: 630, alt: "VS Works — Digital studio for ambitious businesses" };
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -18,6 +19,11 @@ export const metadata: Metadata = {
     template: "%s | VS Works",
   },
   description: siteDescription,
+  alternates: { canonical: "/" },
+  robots: { index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1, "max-video-preview": -1 } },
+  authors: [{ name: "VS Works", url: siteUrl }],
+  creator: "VS Works",
+  publisher: "VS Works",
   applicationName: "VS Works",
   keywords: [
     "VS Works",
@@ -34,11 +40,13 @@ export const metadata: Metadata = {
     siteName: "VS Works",
     title: siteTitle,
     description: siteDescription,
+    images: [socialImage],
   },
   twitter: {
-    card: "summary",
+    card: "summary_large_image",
     title: siteTitle,
     description: siteDescription,
+    images: [socialImage],
   },
   icons: {
     icon: "/imgs/logo.png",

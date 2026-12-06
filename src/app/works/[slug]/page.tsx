@@ -31,7 +31,16 @@ export async function generateMetadata({
       title: `${project.title} | VS Works`,
       description: project.description,
       url: `/works/${project.slug}`,
-      images: [{ url: project.image, alt: project.imageAlt }],
+      images: [
+        { url: "/opengraph-image.svg", width: 1200, height: 630, alt: `${project.title} — VS Works` },
+        { url: project.image, alt: project.imageAlt },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: `${project.title} | VS Works`,
+      description: project.description,
+      images: ["/opengraph-image.svg"],
     },
   };
 }

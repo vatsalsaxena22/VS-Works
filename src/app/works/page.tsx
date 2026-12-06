@@ -7,6 +7,9 @@ export const metadata: Metadata = {
   title: "Selected work",
   description:
     "Explore websites, apps, and digital products built by VS Works.",
+  alternates: { canonical: "/works" },
+  openGraph: { title: "Selected Work | VS Works", description: "Explore websites, apps, and digital products built by VS Works.", url: "/works", images: [{ url: "/opengraph-image.svg", width: 1200, height: 630, alt: "Selected work by VS Works" }] },
+  twitter: { card: "summary_large_image", title: "Selected Work | VS Works", description: "Explore websites, apps, and digital products built by VS Works." },
 };
 
 export default function WorksPage() {
