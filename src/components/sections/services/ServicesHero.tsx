@@ -4,7 +4,7 @@ import Container from "@/components/layout/Container";
 
 export default function ServicesHero() {
   return (
-    <section className="relative overflow-hidden pb-16 pt-32 sm:pb-20 sm:pt-40">
+    <section className="relative overflow-hidden py-16">
       <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_78%_20%,rgba(244,0,9,0.1),transparent_42%),radial-gradient(ellipse_at_20%_10%,rgba(244,0,9,0.055),transparent_42%)]" />
       <Container>
         <div className="relative z-10 grid items-center gap-8 lg:grid-cols-[1fr_360px] lg:gap-10">

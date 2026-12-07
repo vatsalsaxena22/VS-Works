@@ -7,10 +7,10 @@ const whatsappNumber = "919956304705";
 const email = "vatsalsaxena22@gmail.com";
 
 const navLinks = [
-  { name: "Work", href: "/works" },
-  { name: "Services", href: "/services" },
-  { name: "About", href: "/about" },
-  { name: "Contact", href: "/contact" },
+  { name: "Our Works", href: "/works" },
+  { name: "Our Services", href: "/services" },
+  { name: "About Us", href: "/about" },
+  { name: "Contact Us", href: "/contact" },
 ];
 
 function WhatsAppIcon({ className = "size-4" }: { className?: string }) {

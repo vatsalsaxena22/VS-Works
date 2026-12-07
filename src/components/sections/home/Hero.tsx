@@ -12,7 +12,7 @@ const trustPoints = [
 
 export default function Hero() {
   return (
-    <section className="relative isolate overflow-hidden bg-[#080808] py-20 sm:py-12 lg:py-20 lg:flex lg:min-h-[calc(100svh-5rem)] lg:items-center">
+    <section className="relative isolate overflow-hidden bg-[#080808] py-20 sm:py-12 lg:py-14 lg:flex lg:min-h-[calc(100svh-5rem)] lg:items-center">
       <div
         aria-hidden="true"
         className="pointer-events-none absolute -left-40 top-0 -z-10 size-112 rounded-full bg-[#f40009]/12 blur-[130px] sm:size-136"

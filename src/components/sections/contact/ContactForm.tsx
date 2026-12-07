@@ -196,7 +196,7 @@ function GlassSelect({
               onMouseDown={(e) => e.preventDefault()} // keep focus on the trigger
               onClick={() => choose(i)}
               className={`flex cursor-pointer items-center justify-between gap-3 rounded-lg px-3 py-2.5 text-sm transition-colors ${
-                highlighted ? "bg-white/[0.08] text-white" : "text-zinc-300"
+                highlighted ? "bg-white/8 text-white" : "text-zinc-300"
               } ${selected ? "font-medium text-white" : ""}`}
             >
               <span>{option}</span>
@@ -330,7 +330,7 @@ export default function ContactForm({ variant = "page" }: ContactFormProps) {
             />
 
             {/* Gradient hairline border */}
-            <div className="rounded-2xl bg-linear-to-br from-white/20 via-white/5 to-white/10 p-px shadow-[0_25px_80px_-30px_rgba(0,0,0,0.9)]">
+            <div className="rounded-2xl bg-white/5 p-px shadow-[0_25px_80px_-30px_rgba(0,0,0,0.9)]">
               <form
                 ref={formRef}
                 onSubmit={sendEmail}
@@ -348,7 +348,6 @@ export default function ContactForm({ variant = "page" }: ContactFormProps) {
                   {compact && (
                     <div className="mb-5 border-b border-white/10 pb-5">
                       <p className="flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.2em] text-[#f40009]">
-                        <span className="size-1.5 animate-pulse rounded-full bg-[#f40009] shadow-[0_0_10px_#f40009]" />
                         Tell us what you need
                       </p>
                       <h2
