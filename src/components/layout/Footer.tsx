@@ -102,12 +102,12 @@ export default function Footer() {
       <footer className="relative isolate overflow-hidden border-t border-white/10 bg-[#080808]">
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute -right-40 top-0 -z-10 size-[28rem] rounded-full bg-[#f40009]/[0.07] blur-[130px]"
+          className="pointer-events-none absolute -right-40 top-0 -z-10 size-112 rounded-full bg-[#f40009]/[0.07] blur-[130px]"
         />
 
         <div className="mx-auto max-w-7xl px-5 py-12 sm:px-8 sm:py-16 lg:px-10 lg:py-20">
           {/* Four columns */}
-          <div className="grid grid-cols-2 gap-x-6 gap-y-12 sm:gap-x-10 lg:grid-cols-4 lg:gap-10">
+          <div className="grid grid-cols-1 gap-y-12 lg:grid-cols-4 lg:gap-10">
             {/* 1. Brand & Socials */}
             <div>
               <Link
@@ -127,12 +127,12 @@ export default function Footer() {
                     VS Works
                   </span>
                 </div>
-                <span className="mt-2 text-[9px] font-medium uppercase tracking-[0.17em] text-zinc-500 sm:text-[10px]">
+                <span className="mt-2 text-[12px] font-medium uppercase tracking-[0.17em] text-zinc-500 sm:text-[10px]">
                   Research & Development
                 </span>
               </Link>
 
-              <p className="mt-5 max-w-xs text-xs leading-6 text-zinc-400 sm:text-sm">
+              <p className="mt-5 max-w-xs  leading-6 text-zinc-400 sm:text-sm">
                 Building digital experiences and technology that move businesses
                 forward.
               </p>
@@ -155,8 +155,8 @@ export default function Footer() {
             </div>
 
             {/* 2. Explore */}
-            <div>
-              <h3 className="mb-6 text-xs font-semibold uppercase tracking-[0.16em] text-white">
+            <div className="col-span-2 lg:col-span-1">
+              <h3 className="mb-6 text-[12px] font-semibold uppercase tracking-[0.16em] text-white">
                 Explore
               </h3>
               <nav
@@ -176,21 +176,21 @@ export default function Footer() {
             </div>
 
             {/* 3. Get in touch */}
-            <div>
-              <h3 className="mb-6 text-xs font-semibold uppercase tracking-[0.16em] text-white">
+            <div className="col-span-2 lg:col-span-1">
+              <h3 className="mb-6 text-[12px] font-semibold uppercase tracking-[0.16em] text-white">
                 Get in touch
               </h3>
               <div className="flex flex-col gap-5">
                 <a
                   href={`tel:${phoneNumber}`}
-                  className="flex items-start gap-2.5 text-xs leading-5 text-zinc-400 transition hover:text-white sm:text-sm"
+                  className="flex items-start gap-2.5  leading-5 text-zinc-400 transition hover:text-white sm:text-sm"
                 >
                   <Phone className="mt-0.5 size-4 shrink-0 text-[#f40009]" />
                   <span className="break-all">{phoneNumber}</span>
                 </a>
                 <a
                   href={`mailto:${email}`}
-                  className="flex items-start gap-2.5 text-xs leading-5 text-zinc-400 transition hover:text-white sm:text-sm"
+                  className="flex items-start gap-2.5  leading-5 text-zinc-400 transition hover:text-white sm:text-sm"
                 >
                   <Mail className="mt-0.5 size-4 shrink-0 text-[#f40009]" />
                   <span className="break-all">{email}</span>
@@ -199,7 +199,7 @@ export default function Footer() {
                   href={`https://wa.me/${whatsappNumber}`}
                   target="_blank"
                   rel="noreferrer"
-                  className="flex items-center gap-2.5 text-xs text-zinc-400 transition hover:text-white sm:text-sm"
+                  className="flex items-center gap-2.5  text-zinc-400 transition hover:text-white sm:text-sm"
                 >
                   <WhatsAppIcon className="size-4 shrink-0 text-[#f40009]" />
                   Chat on WhatsApp
@@ -208,8 +208,8 @@ export default function Footer() {
             </div>
 
             {/* 4. CTA */}
-            <div className="col-span-2 rounded-2xl border border-white/10 bg-white/[0.025] p-5 sm:p-6 lg:col-span-1 lg:border-0 lg:bg-transparent lg:p-0">
-              <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[#f40009]">
+            <div className="col-span-2 rounded-2xl border border-white/10 bg-white/2.5 p-5 sm:p-6 lg:col-span-1 lg:border-0 lg:bg-transparent lg:p-0">
+              <p className=" font-bold uppercase text-[12px] tracking-[0.16em] text-[#f40009]">
                 Have something in mind?
               </p>
 
@@ -233,13 +233,9 @@ export default function Footer() {
           </div>
 
           {/* Bottom bar */}
-          <div className="mt-12 flex flex-col gap-3 border-t border-white/10 pt-6 text-[11px] leading-5 text-zinc-500 sm:mt-16 sm:flex-row sm:items-center sm:justify-between sm:text-xs">
+          <div className="mt-12 flex flex-col gap-3 border-t border-white/10 pt-6 text-[12px] leading-5 text-zinc-500 sm:mt-16 sm:flex-row sm:items-center sm:justify-between sm:">
             <p>© {new Date().getFullYear()} VS Works. All rights reserved.</p>
-            <p>
-              Web Development <span className="mx-1 text-[#f40009]">·</span>
-              App Development <span className="mx-1 text-[#f40009]">·</span>
-              Technical Consultancy
-            </p>
+            <p>Designed and Developed by <a href="https://vatsalsaxena22.github.io" target="_blank" rel="noreferrer" className="text-[#f40009] font-bold hover:text-white">Vatsal Saxena</a></p>
           </div>
         </div>
       </footer>
@@ -251,7 +247,7 @@ export default function Footer() {
         rel="noreferrer"
         aria-label="Chat with VS Works on WhatsApp"
         title="Chat on WhatsApp"
-        className="fixed bottom-5 right-5 z-50 flex size-13 items-center justify-center rounded-full bg-[#f40009] text-white shadow-[0_4px_30px_#f4000940] transition hover:scale-105 hover:bg-[#d90008] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#f40009] sm:bottom-7 sm:right-7 sm:size-14"
+        className="fixed bottom-5 right-5 z-50 flex size-13 items-center justify-center rounded-full bg-[#f40009] text-white shadow-[0_0_10px_#000] transition hover:scale-105 hover:bg-[#d90008] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#f40009] sm:bottom-7 sm:right-7 sm:size-14"
       >
         <WhatsAppIcon className="size-6 sm:size-7" />
       </a>

@@ -1,31 +1,32 @@
-
 import Link from "next/link";
 import { ArrowUpRight, Check } from "lucide-react";
 import Container from "@/components/layout/Container";
 import FadeIn from "@/components/animations/FadeIn";
 import ContactForm from "@/components/sections/contact/ContactForm";
 
-const trustPoints = ["Clear pricing", "Direct communication", "Built around your goals"];
+const trustPoints = [
+  "Clear pricing",
+  "Direct communication",
+  "Built around your goals",
+];
 
 export default function Hero() {
   return (
-    <section className="relative isolate overflow-hidden bg-[#080808] pb-16 pt-24 sm:pb-20 sm:pt-32 lg:flex lg:min-h-[calc(100svh-5rem)] lg:items-center lg:py-30">
-      <div aria-hidden="true" className="pointer-events-none absolute -left-40 top-0 -z-10 size-112 rounded-full bg-[#f40009]/12 blur-[130px] sm:size-136" />
-      <div aria-hidden="true" className="pointer-events-none absolute -right-40 top-1/3 -z-10 size-96 rounded-full bg-[#f40009]/[0.07] blur-[130px]" />
+    <section className="relative isolate overflow-hidden bg-[#080808] py-20 sm:py-12 lg:py-20 lg:flex lg:min-h-[calc(100svh-5rem)] lg:items-center">
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute -left-40 top-0 -z-10 size-112 rounded-full bg-[#f40009]/12 blur-[130px] sm:size-136"
+      />
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute -right-40 top-1/3 -z-10 size-96 rounded-full bg-[#f40009]/[0.07] blur-[130px]"
+      />
 
       <Container className="relative">
         <div className="grid items-center gap-12 lg:grid-cols-[1.05fr_0.82fr] lg:gap-16">
-
-          <div className="max-w-3xl">
-            <FadeIn>
-              <p className="mb-6 inline-flex items-center gap-2.5 rounded-full border border-white/10 bg-white/4 px-3.5 py-2 text-[10px] font-semibold uppercase tracking-[0.16em] text-zinc-300 sm:mb-8 sm:text-xs">
-                <span className="size-2 rounded-full bg-[#f40009] shadow-[0_0_12px_#f40009]" />
-                Digital studio for ambitious businesses
-              </p>
-            </FadeIn>
-
+          <div className="max-w-3xl text-center sm:text-left gap-16">
             <FadeIn delay={0.08}>
-              <h1 className="max-w-2xl text-[clamp(3.5rem,13vw,5rem)] font-bold leading-[0.94] tracking-[-0.075em] text-white sm:text-6xl sm:leading-[0.98] lg:text-[clamp(4rem,6vw,5.5rem)]">
+              <h1 className="max-w-2xl text-[clamp(4.5rem,13vw,5rem)] font-bold leading-[0.94] tracking-[-0.075em] text-white sm:text-6xl sm:leading-[0.98] lg:text-[clamp(4rem,6vw,5.5rem)]">
                 Built for your
                 <br />
                 <span className="text-[#f40009]">business.</span>
@@ -56,23 +57,11 @@ export default function Hero() {
                 </Link>
               </div>
             </FadeIn>
-
-            <FadeIn delay={0.32}>
-              <ul className="mt-8 grid grid-cols-1 gap-3 border-t border-white/10 pt-6 text-xs font-medium text-zinc-400 min-[400px]:grid-cols-2 sm:flex sm:flex-wrap sm:gap-x-6">
-                {trustPoints.map((point) => (
-                  <li key={point} className="inline-flex items-center gap-2">
-                    <Check className="size-4 shrink-0 text-[#f40009]" aria-hidden="true" />
-                    {point}
-                  </li>
-                ))}
-              </ul>
-            </FadeIn>
           </div>
 
           <FadeIn delay={0.12} className="w-full">
             <ContactForm variant="hero" />
           </FadeIn>
-
         </div>
       </Container>
     </section>
