@@ -5,6 +5,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { ArrowUpRight, Menu, X } from "lucide-react";
 import { useCallback, useEffect, useRef, useState } from "react";
+import { socialLinks } from "@/components/layout/Footer";
 
 const navItems = [
   { name: "Home", href: "/" },
@@ -12,6 +13,76 @@ const navItems = [
   { name: "Services", href: "/services" },
   { name: "About", href: "/about" },
 ];
+
+function SuduMascot() {
+  const mascotRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    const resetGaze = () => {
+      mascotRef.current?.style.setProperty("--sudu-gaze-x", "0px");
+      mascotRef.current?.style.setProperty("--sudu-gaze-y", "0px");
+    };
+
+    const followPointer = (event: PointerEvent) => {
+      const mascot = mascotRef.current;
+      if (!mascot) return;
+
+      const bounds = mascot.getBoundingClientRect();
+      const x = event.clientX - (bounds.left + bounds.width / 2);
+      const y = event.clientY - (bounds.top + bounds.height / 2);
+      const distance = Math.hypot(x, y);
+      const travel = Math.min(2, distance / 40);
+
+      mascot.style.setProperty(
+        "--sudu-gaze-x",
+        `${distance ? (x / distance) * travel : 0}px`,
+      );
+      mascot.style.setProperty(
+        "--sudu-gaze-y",
+        `${distance ? (y / distance) * travel : 0}px`,
+      );
+    };
+
+    const handlePointerOut = (event: PointerEvent) => {
+      if (event.relatedTarget === null) resetGaze();
+    };
+
+    window.addEventListener("pointermove", followPointer);
+    window.addEventListener("pointerout", handlePointerOut);
+
+    return () => {
+      window.removeEventListener("pointermove", followPointer);
+      window.removeEventListener("pointerout", handlePointerOut);
+    };
+  }, []);
+
+  return (
+    <div
+      ref={mascotRef}
+      role="img"
+      aria-label="Sudu, the VS Works mascot"
+      title="Sudu"
+      className="relative flex size-10 shrink-0 items-center justify-center rounded-md border border-white/10 bg-white/6 shadow-[inset_0_1px_0_rgba(255,255,255,0.08)] transition-colors duration-200 hover:border-[#f40009]/40 hover:bg-white/9"
+    >
+      <span className="-translate-y-1 flex items-center gap-1.5">
+        {[0, 1].map((eye) => (
+          <span
+            key={eye}
+            className="flex size-2.5 items-center justify-center rounded-full bg-[#fff4e8]"
+          >
+            <span
+              className="size-1 rounded-full bg-[#302527] transition-transform duration-100"
+              style={{
+                transform:
+                  "translate(var(--sudu-gaze-x, 0px), var(--sudu-gaze-y, 0px))",
+              }}
+            />
+          </span>
+        ))}
+      </span>
+    </div>
+  );
+}
 
 export default function Navbar() {
   const pathname = usePathname();
@@ -73,7 +144,39 @@ export default function Navbar() {
 
   return (
     <>
-      <header className="fixed inset-x-0 top-0 z-50 border-b border-white/[0.07] bg-[#080808]/85 backdrop-blur-xl ">
+      <div className="border-b border-white/[0.06] bg-[#0d0d0e]">
+        <div className="mx-auto flex min-h-12 max-w-7xl items-center justify-between gap-3 px-5 sm:px-8 lg:px-10">
+          <p className="flex min-w-0 items-center gap-2 text-[10px] font-medium tracking-wide text-zinc-400 sm:text-xs">
+            <span className="size-1.5 shrink-0 rounded-full bg-[#f40009] shadow-[0_0_8px_rgba(244,0,9,0.65)]" />
+            <span className="truncate sm:hidden">
+              Digital studio &middot; India
+            </span>
+            <span className="hidden truncate sm:inline">
+              India&apos;s #1 Web Research &amp; Development
+            </span>
+          </p>
+          <div className="flex shrink-0 items-center gap-1.5 sm:gap-2">
+            <div className="flex items-center gap-0.5 sm:gap-1">
+              {socialLinks.map(({ name, href, icon: Icon }) => (
+                <a
+                  key={name}
+                  href={href}
+                  target="_blank"
+                  rel="noreferrer"
+                  aria-label={name}
+                  title={name}
+                  className="flex size-8 items-center justify-center rounded-lg text-zinc-500 transition-colors hover:bg-white/[0.06] hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#f40009]"
+                >
+                  <Icon />
+                </a>
+              ))}
+            </div>
+            <span aria-hidden="true" className="mx-1 h-5 w-px bg-white/10" />
+            <SuduMascot />
+          </div>
+        </div>
+      </div>
+      <header className="sticky inset-x-0 top-0 z-50 border-b border-white/[0.07] bg-[#080808]/85 backdrop-blur-xl ">
         <div className="mx-auto flex h-19 max-w-7xl items-center justify-between px-5 sm:px-8 lg:px-10">
           {/* Brand */}
           <Link
@@ -127,7 +230,7 @@ export default function Navbar() {
               href="/contact"
               className="group inline-flex min-h-10 items-center gap-3 rounded-lg bg-[#f40009] px-5 py-2.5 text-[13px] font-semibold text-white transition-all duration-300 hover:bg-[#d90008] hover:shadow-[0_0_25px_rgba(244,0,9,0.2)] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#f40009]"
             >
-              Let's talk
+              Let&apos;s talk
               <ArrowUpRight className="size-4 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
             </Link>
           </div>
@@ -176,7 +279,7 @@ export default function Navbar() {
           >
             <nav
               aria-label="Mobile navigation"
-              className="flex flex-1 flex-col pt-5"
+              className="flex flex-1 flex-col "
             >
               {navItems.map((item, index) => {
                 const active = isActive(item.href);
@@ -209,7 +312,8 @@ export default function Navbar() {
 
             <div className="border-t border-white/10 pt-6">
               <p className="mb-4 text-xs leading-6 text-zinc-500">
-                Have an idea or a project in mind? Let's build something great.
+                Have an idea or a project in mind? Let&apos;s build something
+                great.
               </p>
 
               <Link
@@ -225,7 +329,6 @@ export default function Navbar() {
           </aside>
         </div>
       </header>
-      <div className="h-19"></div>
     </>
   );
 }

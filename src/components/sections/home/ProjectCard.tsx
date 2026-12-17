@@ -27,7 +27,7 @@ export default function ProjectCard({
       aria-label={`View the ${title} case study`}
       className="group block h-full overflow-hidden rounded-2xl border border-white/10 bg-[#141414] transition duration-300 hover:-translate-y-1 hover:border-[#f40009]/40 hover:bg-[#191919] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#f40009]"
     >
-      <div className="relative aspect-16/8 overflow-hidden bg-[#111111]">
+      <div className="relative aspect-16/7.5 overflow-hidden bg-[#111111]">
         <Image
           src={image}
           alt={imageAlt}
@@ -36,7 +36,7 @@ export default function ProjectCard({
           unoptimized
           className="object-cover transition duration-700 ease-out group-hover:scale-[1.025]"
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent" />
+        <div className="absolute inset-0 bg-linear-to-t from-black/40 via-transparent to-transparent" />
         <div className="absolute left-5 top-5">
           <span className="rounded-full border border-white/15 bg-black/50 px-3.5 py-1.5 text-[10px] font-medium uppercase tracking-[0.2em] text-zinc-200 backdrop-blur-md">
             {category}

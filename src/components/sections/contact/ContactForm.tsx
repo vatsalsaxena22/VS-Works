@@ -9,7 +9,7 @@ import {
   type KeyboardEvent,
 } from "react";
 import emailjs from "@emailjs/browser";
-import { ArrowUpRight, Check, ChevronDown } from "lucide-react";
+import { ArrowUpRight, Check, ChevronDown, Mail, Phone } from "lucide-react";
 import { services } from "@/data/services";
 
 type FormStatus = "idle" | "sending" | "success" | "error";
@@ -264,9 +264,10 @@ export default function ContactForm({ variant = "page" }: ContactFormProps) {
         serviceId,
         templateId,
         {
-          user_name: String(formData.get("user_name") ?? ""),
-          user_email: String(formData.get("user_email") ?? ""),
+          formName: String(formData.get("user_name") ?? ""),
+          formEmail: String(formData.get("user_email") ?? ""),
           message: `Project type: ${projectType}\n\n${message}`,
+          source: "VS Works",
         },
         publicKey,
       );
@@ -277,7 +278,7 @@ export default function ContactForm({ variant = "page" }: ContactFormProps) {
     } catch {
       setStatus("error");
       setFeedback(
-        "We couldn’t send your inquiry. Please try again or email vatsalsaxena22@gmail.com.",
+        "We couldn't send your inquiry. Please try again or email vatsalsaxena22@gmail.com.",
       );
     }
   };
@@ -311,13 +312,24 @@ export default function ContactForm({ variant = "page" }: ContactFormProps) {
                 A few details will help us understand what you have in mind and
                 how VSW can help move it forward.
               </p>
-              <a
-                href="mailto:vatsalsaxena22@gmail.com"
-                className="group mt-7 inline-flex items-center gap-2 text-sm font-medium text-zinc-300 transition hover:text-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
-              >
-                vatsalsaxena22@gmail.com
-                <ArrowUpRight className="size-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-              </a>
+              <div className="flex flex-col">
+                <a
+                  href="mailto:vatsalsaxena22@gmail.com"
+                  className="group mt-7 inline-flex items-center gap-2 text-sm font-medium text-zinc-300 transition hover:text-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
+                >
+                  <Mail className="mt-0.5 size-4 shrink-0 text-[#f40009]" />
+                  vatsalsaxena22@gmail.com
+                  <ArrowUpRight className="size-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                </a>
+                <a
+                  href="tel:+919956304705"
+                  className="group mt-7 inline-flex items-center gap-2 text-sm font-medium text-zinc-300 transition hover:text-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
+                >
+                  <Phone className="mt-0.5 size-4 shrink-0 text-[#f40009]" />
+                  +91 9956304705
+                  <ArrowUpRight className="size-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                </a>
+              </div>
             </div>
           )}
 

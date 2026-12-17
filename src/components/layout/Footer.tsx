@@ -73,7 +73,7 @@ function GitHubIcon() {
   );
 }
 
-const socialLinks = [
+export const socialLinks = [
   {
     name: "WhatsApp",
     href: `https://wa.me/${whatsappNumber}`,

@@ -33,7 +33,12 @@ export async function generateMetadata({
       description: project.description,
       url: `/works/${project.slug}`,
       images: [
-        { url: "/opengraph-image.jpg", width: 1200, height: 630, alt: `${project.title} — VS Works` },
+        {
+          url: "/opengraph-image.jpg",
+          width: 1200,
+          height: 630,
+          alt: `${project.title} — VS Works`,
+        },
         { url: project.image, alt: project.imageAlt },
       ],
     },
@@ -54,7 +59,7 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
 
   return (
     <main id="main" className="bg-transparent text-foreground">
-      <section className="relative overflow-hidden pb-20 pt-32 sm:pb-28 sm:pt-40">
+      <section className="relative overflow-hidden py-10 sm:py-12 lg:py-14">
         <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_78%_20%,rgba(244,0,9,0.07),transparent_42%)]" />
 
         <Container>
@@ -67,6 +72,46 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
           </Link>
 
           <div className="relative mt-12 grid items-start gap-12 lg:grid-cols-[1fr_1fr] lg:gap-16">
+            {/* Project preview */}
+            <div className="space-y-5 lg:sticky lg:top-32">
+              <div className="relative aspect-16/7.75 overflow-hidden rounded border border-white/10 bg-[#141414]">
+                <a
+                  href={project.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <Image
+                    src={project.image}
+                    alt={project.imageAlt}
+                    fill
+                    sizes="(max-width: 1024px) 100vw, 50vw"
+                    unoptimized
+                    priority
+                    className="object-cover object-top transition-transform duration-700 hover:scale-[1.02]"
+                  />
+                </a>
+              </div>
+
+              <div className="flex items-center justify-between border-t border-white/10 pt-5">
+                <div>
+                  <p className="text-[10px] uppercase tracking-[0.18em] text-zinc-600">
+                    Project type
+                  </p>
+                  <p className="mt-2 text-sm font-medium text-white">
+                    {project.category}
+                  </p>
+                </div>
+                <div className="text-right">
+                  <p className="text-[10px] uppercase tracking-[0.18em] text-zinc-600">
+                    Completed
+                  </p>
+                  <p className="mt-2 text-sm font-medium text-white">
+                    {project.year}
+                  </p>
+                </div>
+              </div>
+            </div>
+
             {/* Project information */}
             <div className="lg:sticky lg:top-32">
               <div className="flex flex-wrap items-center gap-3">
@@ -125,42 +170,6 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
                 <span className="text-xs text-zinc-600">
                   Live client project
                 </span>
-              </div>
-            </div>
-
-            {/* Project preview */}
-            <div className="space-y-5 lg:sticky lg:top-32">
-              <div className="relative aspect-16/8 overflow-hidden rounded border border-white/10 bg-[#141414]">
-                <a href={project.href} target="_blank" rel="noopener noreferrer">
-                  <Image
-                  src={project.image}
-                  alt={project.imageAlt}
-                  fill
-                  sizes="(max-width: 1024px) 100vw, 50vw"
-                  unoptimized
-                  priority
-                  className="object-cover object-top transition-transform duration-700 hover:scale-[1.02]"
-                />
-                </a>
-              </div>
-
-              <div className="flex items-center justify-between border-t border-white/10 pt-5">
-                <div>
-                  <p className="text-[10px] uppercase tracking-[0.18em] text-zinc-600">
-                    Project type
-                  </p>
-                  <p className="mt-2 text-sm font-medium text-white">
-                    {project.category}
-                  </p>
-                </div>
-                <div className="text-right">
-                  <p className="text-[10px] uppercase tracking-[0.18em] text-zinc-600">
-                    Completed
-                  </p>
-                  <p className="mt-2 text-sm font-medium text-white">
-                    {project.year}
-                  </p>
-                </div>
               </div>
             </div>
           </div>
